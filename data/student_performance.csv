@@ -1,0 +1,1009 @@
+student_id,gender,region,parent_education,lunch,test_prep,study_hours_per_week,attendance_pct,sleep_hours,math_score,reading_score,writing_score,result
+S00001,female,East,bachelor,standard,none,12.3,91.5,8.3,64.0,82.0,78.0,pass
+S00002,male,West,master,free/reduced,none,9.7,97.4,5.6,67.0,59.0,62.0,pass
+S00003,male,West,some college,free/reduced,none,6.9,73.9,5.9,36.0,35.0,37.0,fail
+S00004,female,South,some college,free/reduced,completed,5.7,97.5,7.8,59.0,61.0,62.0,pass
+S00005,female,South,bachelor,standard,completed,11.8,85.5,8.2,66.0,70.0,63.0,pass
+S00006,male,East,some college,standard,none,9.7,93.9,,73.0,70.0,64.0,pass
+S00007,female,South,bachelor,free/reduced,none,8.6,,7.0,37.0,42.0,40.0,fail
+S00008,male,West,some college,free/reduced,completed,19.7,88.0,5.5,68.0,67.0,60.0,pass
+S00009,female,South,high school,standard,completed,11.6,89.9,6.8,82.0,81.0,80.0,pass
+S00010,female,North,bachelor,standard,none,18.4,97.2,7.9,73.0,68.0,68.0,pass
+S00011,male,North,high school,standard,completed,9.3,75.3,6.5,44.0,41.0,47.0,fail
+S00012,male,West,high school,standard,completed,13.2,88.2,6.7,55.0,54.0,57.0,fail
+S00013,male,North,some college,standard,completed,11.7,79.3,5.8,47.0,47.0,49.0,fail
+S00014,male,North,bachelor,standard,completed,3.5,92.0,6.3,58.0,50.0,54.0,fail
+S00015,male,South,bachelor,standard,completed,19.1,94.2,,92.0,83.0,82.0,pass
+S00016,male,North,high school,free/reduced,completed,11.3,98.3,7.1,60.0,57.0,57.0,fail
+S00017,male,South,high school,standard,completed,15.7,83.7,5.9,61.0,60.0,64.0,pass
+S00018,female,East,master,standard,none,8.2,95.4,6.7,61.0,63.0,69.0,pass
+S00019,male,North,high school,standard,none,11.2,98.9,5.2,48.0,52.0,48.0,fail
+S00020,female,West,high school,standard,completed,7.7,74.9,5.9,40.0,43.0,36.0,fail
+S00021,male,West,high school,standard,none,18.2,92.9,8.5,73.0,67.0,60.0,pass
+S00022,female,South,some college,standard,completed,13.6,95.7,6.8,62.0,67.0,64.0,pass
+S00023,female,North,bachelor,standard,none,13.8,85.9,9.1,67.0,71.0,59.0,pass
+S00024,male,East,bachelor,standard,none,18.8,78.3,6.9,63.0,61.0,67.0,pass
+S00025,male,North,bachelor,free/reduced,none,17.8,95.5,7.0,72.0,66.0,70.0,pass
+S00026,male,South,high school,standard,none,15.8,78.4,7.7,60.0,58.0,56.0,fail
+S00027,female,West,some college,free/reduced,none,4.9,86.6,4.1,45.0,48.0,42.0,fail
+S00028,male,West,some college,free/reduced,none,8.5,87.7,7.2,59.0,56.0,59.0,fail
+S00029,male,East,high school,free/reduced,completed,7.0,93.7,6.9,57.0,51.0,48.0,fail
+S00030,female,South,high school,standard,none,15.6,83.0,8.6,54.0,65.0,56.0,fail
+S00031,female,East,high school,standard,none,12.9,82.5,8.1,61.0,63.0,59.0,pass
+S00032,female,East,high school,standard,none,5.0,88.8,5.8,43.0,47.0,46.0,fail
+S00033,female,South,some college,free/reduced,none,11.1,96.1,8.4,63.0,57.0,60.0,pass
+S00034,male,East,bachelor,standard,none,4.5,100.0,6.7,67.0,55.0,62.0,pass
+S00035,male,North,high school,free/reduced,completed,11.7,75.9,6.0,52.0,46.0,52.0,fail
+S00036,female,North,some college,standard,completed,3.7,90.5,7.2,63.0,64.0,64.0,pass
+S00037,male,South,bachelor,free/reduced,none,14.6,79.3,6.8,68.0,67.0,72.0,pass
+S00038,male,North,bachelor,standard,none,13.9,96.2,8.7,75.0,69.0,68.0,pass
+S00039,female,North,bachelor,standard,none,21.5,80.5,7.4,66.0,73.0,63.0,pass
+S00040,male,West,some college,standard,none,16.2,82.6,7.2,54.0,45.0,44.0,fail
+S00041,female,West,,standard,completed,9.9,83.3,8.0,74.0,72.0,69.0,pass
+S00042,male,East,high school,standard,none,16.1,87.4,8.2,63.0,63.0,61.0,pass
+S00043,male,West,some college,standard,completed,5.0,90.6,7.9,58.0,56.0,50.0,fail
+S00044,female,West,high school,standard,none,7.2,91.9,8.6,60.0,67.0,63.0,pass
+S00045,female,North,some college,standard,none,13.7,88.0,7.7,51.0,60.0,61.0,fail
+S00046,male,South,some college,standard,none,1.2,77.4,7.2,46.0,33.0,42.0,fail
+S00047,female,South,high school,free/reduced,none,11.8,93.8,8.4,66.0,60.0,53.0,fail
+S00048,male,North,bachelor,standard,completed,6.9,87.6,6.9,55.0,47.0,44.0,fail
+S00049,male,East,high school,standard,none,12.5,97.3,7.0,64.0,64.0,59.0,pass
+S00050,male,South,high school,standard,completed,6.6,82.3,8.9,69.0,66.0,68.0,pass
+S00051,male,South,high school,standard,completed,14.1,75.2,8.8,74.0,63.0,64.0,pass
+S00052,female,North,some college,standard,none,12.1,87.7,7.0,70.0,69.0,66.0,pass
+S00053,female,North,high school,standard,none,19.0,98.4,6.5,70.0,77.0,80.0,pass
+S00054,female,West,,free/reduced,none,12.0,89.3,8.6,66.0,59.0,63.0,pass
+S00055,female,North,high school,standard,none,8.2,86.4,7.9,39.0,42.0,40.0,fail
+S00056,female,North,bachelor,free/reduced,completed,10.8,81.0,7.3,50.0,56.0,52.0,fail
+S00057,male,North,master,standard,none,5.3,100.0,6.6,59.0,69.0,67.0,pass
+S00058,female,South,some college,standard,completed,14.0,79.8,7.4,56.0,64.0,60.0,pass
+S00059,male,East,some college,standard,completed,14.9,82.2,7.0,66.0,70.0,67.0,pass
+S00060,male,South,bachelor,standard,none,24.3,92.6,6.3,84.0,83.0,80.0,pass
+S00061,male,North,master,standard,completed,8.9,73.2,7.1,76.0,70.0,74.0,pass
+S00062,male,North,some college,free/reduced,none,10.7,98.2,7.3,53.0,55.0,55.0,fail
+S00063,female,West,bachelor,free/reduced,completed,9.1,93.0,6.6,50.0,58.0,61.0,fail
+S00064,male,East,master,standard,none,13.1,95.2,8.0,71.0,74.0,77.0,pass
+S00065,female,East,bachelor,standard,completed,13.9,92.5,8.4,72.0,81.0,80.0,pass
+S00066,female,East,some college,standard,completed,11.7,86.7,8.1,64.0,70.0,66.0,pass
+S00067,male,East,high school,standard,completed,17.4,79.5,6.7,72.0,76.0,80.0,pass
+S00068,female,North,high school,standard,none,8.9,86.9,7.8,46.0,59.0,56.0,fail
+S00069,female,South,some college,free/reduced,completed,16.9,,7.1,70.0,66.0,77.0,pass
+S00070,female,South,some college,free/reduced,none,14.7,91.9,5.6,63.0,73.0,70.0,pass
+S00071,male,South,some college,standard,completed,11.9,94.5,7.7,63.0,64.0,67.0,pass
+S00072,female,West,some college,standard,none,10.4,99.8,7.2,60.0,64.0,66.0,pass
+S00073,female,South,some college,free/reduced,none,24.1,91.0,9.9,78.0,80.0,79.0,pass
+S00074,female,East,bachelor,free/reduced,none,7.9,95.4,8.6,63.0,59.0,59.0,pass
+S00075,male,West,high school,standard,none,13.5,85.6,7.8,64.0,63.0,63.0,pass
+S00076,female,South,high school,standard,none,8.2,84.2,7.3,51.0,53.0,55.0,fail
+S00077,female,West,bachelor,free/reduced,completed,20.9,91.8,7.2,73.0,78.0,81.0,pass
+S00078,female,East,bachelor,free/reduced,none,16.4,84.9,5.9,62.0,66.0,64.0,pass
+S00079,male,West,,standard,completed,8.6,90.2,5.1,73.0,68.0,67.0,pass
+S00080,male,South,bachelor,free/reduced,none,14.6,79.5,6.0,58.0,61.0,60.0,fail
+S00081,male,South,bachelor,standard,completed,13.3,80.9,6.9,62.0,54.0,51.0,fail
+S00082,female,South,high school,free/reduced,completed,9.4,93.1,4.7,62.0,58.0,64.0,pass
+S00083,female,North,some college,standard,none,15.8,95.1,6.4,42.0,63.0,55.0,fail
+S00084,male,South,high school,standard,completed,13.9,80.1,6.7,61.0,62.0,65.0,pass
+S00085,male,West,some college,standard,completed,13.1,93.4,6.8,75.0,73.0,75.0,pass
+S00086,male,East,,standard,completed,11.8,83.7,6.3,68.0,63.0,65.0,pass
+S00087,female,North,high school,standard,none,14.2,88.1,6.6,60.0,64.0,62.0,pass
+S00088,female,South,some college,standard,none,13.1,99.3,8.9,48.0,49.0,44.0,fail
+S00089,male,North,high school,standard,completed,12.3,94.5,7.7,65.0,61.0,58.0,pass
+S00090,male,North,high school,standard,none,8.8,94.4,6.4,62.0,58.0,64.0,pass
+S00091,female,West,high school,free/reduced,completed,20.5,100.0,6.9,76.0,78.0,78.0,pass
+S00092,male,South,high school,free/reduced,none,6.7,82.4,7.0,52.0,48.0,54.0,fail
+S00093,male,South,master,free/reduced,completed,14.1,80.1,6.2,63.0,66.0,71.0,pass
+S00094,female,East,some college,standard,none,10.4,82.2,6.2,44.0,52.0,51.0,fail
+S00095,male,North,,standard,none,20.8,86.0,8.1,68.0,68.0,68.0,pass
+S00096,female,North,bachelor,free/reduced,completed,7.5,69.2,6.5,58.0,55.0,53.0,fail
+S00097,female,East,high school,standard,completed,8.3,86.3,5.8,47.0,43.0,40.0,fail
+S00098,male,East,high school,standard,completed,7.2,83.6,7.0,47.0,42.0,41.0,fail
+S00099,male,West,bachelor,free/reduced,completed,13.6,94.3,7.1,61.0,53.0,58.0,fail
+S00100,female,East,high school,free/reduced,none,5.1,90.8,4.8,50.0,59.0,54.0,fail
+S00101,male,South,master,standard,none,9.6,83.2,7.0,62.0,55.0,54.0,fail
+S00102,female,East,high school,free/reduced,none,1.2,92.7,8.0,50.0,54.0,49.0,fail
+S00103,male,West,bachelor,standard,none,13.2,93.8,7.5,69.0,65.0,72.0,pass
+S00104,female,East,bachelor,free/reduced,none,9.5,81.9,9.5,46.0,44.0,37.0,fail
+S00105,male,West,high school,standard,completed,4.6,84.1,8.4,62.0,52.0,57.0,fail
+S00106,male,East,,standard,none,17.4,70.2,8.6,50.0,44.0,44.0,fail
+S00107,male,West,master,standard,none,5.5,79.3,10.1,51.0,47.0,47.0,fail
+S00108,male,North,high school,standard,none,16.0,82.1,7.8,58.0,69.0,65.0,pass
+S00109,female,East,some college,free/reduced,none,8.5,88.6,7.2,47.0,57.0,58.0,fail
+S00110,male,South,some college,standard,none,20.0,80.4,8.1,67.0,68.0,70.0,pass
+S00111,female,East,high school,free/reduced,completed,15.7,,6.4,48.0,53.0,53.0,fail
+S00112,male,East,bachelor,free/reduced,none,7.0,78.2,7.1,39.0,42.0,47.0,fail
+S00113,male,West,bachelor,standard,completed,7.4,89.4,6.3,56.0,54.0,59.0,fail
+S00114,female,West,some college,free/reduced,completed,15.0,91.4,7.4,60.0,70.0,70.0,pass
+S00115,male,North,bachelor,standard,completed,10.7,91.2,6.3,69.0,73.0,70.0,pass
+S00116,male,East,,standard,completed,11.2,88.1,6.2,53.0,48.0,52.0,fail
+S00117,female,East,high school,standard,none,18.4,,7.5,63.0,76.0,74.0,pass
+S00118,female,South,some college,free/reduced,none,8.3,83.0,6.8,47.0,53.0,49.0,fail
+S00119,female,North,master,free/reduced,none,12.5,84.7,4.9,66.0,65.0,58.0,pass
+S00120,female,North,high school,free/reduced,completed,16.8,84.8,5.4,54.0,55.0,50.0,fail
+S00121,female,East,high school,free/reduced,completed,16.0,88.6,,60.0,76.0,74.0,pass
+S00122,male,South,some college,free/reduced,none,11.2,99.4,6.0,57.0,55.0,56.0,fail
+S00123,male,West,bachelor,standard,none,10.6,94.5,7.5,67.0,65.0,60.0,pass
+S00124,female,South,high school,free/reduced,completed,3.3,80.1,7.2,36.0,38.0,41.0,fail
+S00125,male,West,some college,standard,completed,6.7,93.4,8.2,42.0,40.0,41.0,fail
+S00126,male,South,bachelor,standard,none,13.6,93.1,7.8,66.0,67.0,73.0,pass
+S00127,female,East,some college,standard,completed,11.3,81.6,8.2,66.0,73.0,72.0,pass
+S00128,male,North,high school,standard,completed,12.4,94.8,7.7,70.0,72.0,67.0,pass
+S00129,male,East,high school,standard,completed,17.2,86.7,7.2,75.0,65.0,67.0,pass
+S00130,male,West,some college,standard,none,6.1,76.7,8.2,61.0,64.0,65.0,pass
+S00131,male,West,some college,standard,none,10.8,91.6,8.0,58.0,56.0,54.0,fail
+S00132,male,West,bachelor,standard,completed,12.9,89.7,7.4,84.0,70.0,65.0,pass
+S00133,female,North,some college,free/reduced,none,8.5,86.2,8.4,55.0,62.0,60.0,fail
+S00134,male,South,bachelor,standard,none,19.2,87.7,4.4,83.0,73.0,71.0,pass
+S00135,male,North,master,standard,none,16.5,82.2,6.7,70.0,66.0,70.0,pass
+S00136,female,North,some college,standard,none,13.5,92.9,6.7,59.0,55.0,54.0,fail
+S00137,male,East,some college,standard,completed,21.0,87.7,8.3,72.0,65.0,73.0,pass
+S00138,female,East,master,standard,none,4.5,89.3,8.7,66.0,62.0,55.0,pass
+S00139,female,East,high school,free/reduced,completed,12.0,90.9,5.4,60.0,64.0,63.0,pass
+S00140,female,West,bachelor,standard,none,13.8,78.8,8.6,63.0,77.0,79.0,pass
+S00141,male,East,bachelor,free/reduced,none,7.4,80.8,5.7,73.0,69.0,66.0,pass
+S00142,female,West,high school,free/reduced,none,13.5,70.3,5.7,59.0,58.0,55.0,fail
+S00143,female,North,some college,standard,completed,6.5,92.5,6.7,53.0,62.0,55.0,fail
+S00144,female,North,high school,free/reduced,none,15.5,78.3,6.6,55.0,60.0,55.0,fail
+S00145,male,East,high school,standard,none,17.3,89.1,5.3,61.0,52.0,54.0,fail
+S00146,male,West,some college,free/reduced,completed,13.4,91.0,7.7,61.0,60.0,56.0,fail
+S00147,female,North,high school,free/reduced,none,2.7,92.8,7.7,38.0,44.0,42.0,fail
+S00148,female,South,bachelor,free/reduced,none,7.2,78.4,8.2,49.0,48.0,49.0,fail
+S00149,male,East,master,free/reduced,none,14.8,87.5,6.5,61.0,51.0,51.0,fail
+S00150,female,North,bachelor,free/reduced,completed,12.1,100.0,7.0,74.0,86.0,79.0,pass
+S00151,male,South,high school,free/reduced,none,0.0,100.0,7.0,42.0,46.0,49.0,fail
+S00152,female,West,high school,standard,none,18.2,95.9,8.9,76.0,66.0,70.0,pass
+S00153,male,East,high school,free/reduced,none,12.7,90.7,3.9,58.0,53.0,50.0,fail
+S00154,female,North,high school,free/reduced,none,7.9,80.0,5.9,54.0,50.0,44.0,fail
+S00155,female,West,master,standard,none,17.0,93.7,7.0,73.0,80.0,73.0,pass
+S00156,male,South,some college,free/reduced,none,8.6,86.7,5.8,57.0,58.0,58.0,fail
+S00157,female,West,high school,standard,none,8.6,92.5,6.7,51.0,68.0,63.0,pass
+S00158,male,North,bachelor,standard,none,13.8,82.9,6.9,72.0,65.0,69.0,pass
+S00159,male,East,some college,standard,completed,20.9,86.6,6.3,89.0,79.0,79.0,pass
+S00160,male,South,high school,standard,none,20.1,89.3,7.1,68.0,72.0,67.0,pass
+S00161,male,North,high school,free/reduced,none,13.8,90.0,7.7,57.0,54.0,59.0,fail
+S00162,male,West,some college,standard,completed,14.3,91.9,,85.0,79.0,77.0,pass
+S00163,female,North,bachelor,standard,completed,16.0,83.4,6.5,66.0,69.0,69.0,pass
+S00164,female,North,high school,standard,completed,5.7,77.3,6.8,51.0,47.0,43.0,fail
+S00165,female,South,master,standard,none,15.2,100.0,,76.0,78.0,74.0,pass
+S00166,male,East,bachelor,free/reduced,none,8.3,100.0,5.1,55.0,48.0,52.0,fail
+S00167,female,West,bachelor,free/reduced,none,13.6,91.6,7.5,53.0,65.0,59.0,fail
+S00168,female,West,high school,standard,none,10.9,77.4,6.5,49.0,53.0,55.0,fail
+S00169,female,North,,standard,none,14.5,81.8,8.4,52.0,56.0,47.0,fail
+S00170,female,South,bachelor,standard,none,12.6,92.1,7.7,49.0,56.0,53.0,fail
+S00171,female,North,high school,standard,none,0.0,98.7,8.3,40.0,36.0,37.0,fail
+S00172,female,East,some college,standard,completed,12.9,78.3,5.9,63.0,63.0,70.0,pass
+S00173,male,West,bachelor,standard,none,15.2,87.0,6.6,71.0,76.0,70.0,pass
+S00174,male,East,high school,standard,none,14.2,89.6,5.6,61.0,61.0,64.0,pass
+S00175,male,East,bachelor,standard,completed,11.5,94.9,6.2,46.0,52.0,55.0,fail
+S00176,female,South,master,standard,completed,20.2,85.3,8.4,87.0,82.0,81.0,pass
+S00177,male,West,bachelor,standard,none,13.6,75.5,8.6,53.0,57.0,56.0,fail
+S00178,female,South,some college,free/reduced,none,14.2,93.0,5.7,56.0,63.0,63.0,pass
+S00179,male,North,bachelor,free/reduced,none,17.2,97.0,6.5,61.0,70.0,63.0,pass
+S00180,male,South,some college,standard,none,13.8,87.3,6.9,63.0,62.0,59.0,pass
+S00181,male,North,bachelor,free/reduced,completed,7.5,91.2,7.6,53.0,61.0,65.0,fail
+S00182,female,North,bachelor,free/reduced,none,0.0,84.2,5.1,36.0,47.0,45.0,fail
+S00183,female,North,bachelor,standard,none,9.6,81.2,5.2,68.0,65.0,63.0,pass
+S00184,male,South,high school,standard,none,15.8,96.2,7.5,73.0,70.0,68.0,pass
+S00185,female,East,high school,standard,none,10.2,91.1,4.9,51.0,59.0,62.0,fail
+S00186,female,South,high school,free/reduced,none,16.0,91.9,6.5,66.0,66.0,69.0,pass
+S00187,female,South,some college,standard,none,12.7,100.0,7.2,63.0,75.0,70.0,pass
+S00188,female,West,some college,free/reduced,completed,18.4,79.6,7.5,51.0,55.0,62.0,fail
+S00189,female,East,some college,standard,completed,10.5,83.6,6.8,68.0,75.0,78.0,pass
+S00190,female,South,some college,standard,none,14.3,89.3,6.6,62.0,63.0,64.0,pass
+S00191,male,North,bachelor,free/reduced,none,14.5,83.5,7.9,71.0,71.0,66.0,pass
+S00192,male,West,master,standard,completed,19.5,94.3,7.3,74.0,74.0,70.0,pass
+S00193,male,North,high school,free/reduced,none,3.5,,6.3,37.0,32.0,31.0,fail
+S00194,female,South,bachelor,free/reduced,none,9.7,80.1,7.0,56.0,72.0,70.0,pass
+S00195,male,West,bachelor,free/reduced,completed,16.2,88.5,7.4,63.0,61.0,55.0,fail
+S00196,female,South,some college,standard,none,19.7,89.4,8.9,77.0,82.0,83.0,pass
+S00197,female,East,high school,free/reduced,none,13.2,95.5,7.9,59.0,65.0,68.0,pass
+S00198,female,East,bachelor,standard,none,10.5,91.1,8.3,57.0,62.0,63.0,pass
+S00199,female,East,master,standard,none,15.8,91.7,6.3,66.0,70.0,66.0,pass
+S00200,male,North,bachelor,free/reduced,none,16.3,90.6,6.4,56.0,54.0,51.0,fail
+S00201,female,North,master,free/reduced,completed,10.2,86.5,6.7,61.0,73.0,70.0,pass
+S00202,male,South,master,standard,none,13.7,82.3,6.8,60.0,54.0,54.0,fail
+S00203,female,North,some college,standard,none,17.9,90.3,5.9,63.0,65.0,66.0,pass
+S00204,male,West,some college,free/reduced,completed,21.5,85.3,8.4,84.0,76.0,81.0,pass
+S00205,female,North,some college,free/reduced,none,15.7,100.0,8.0,68.0,71.0,74.0,pass
+S00206,female,East,master,standard,none,12.2,98.7,6.7,57.0,62.0,55.0,fail
+S00207,male,East,high school,free/reduced,none,11.7,93.1,7.7,61.0,65.0,65.0,pass
+S00208,male,East,some college,standard,completed,14.8,91.0,7.2,71.0,70.0,68.0,pass
+S00209,female,South,bachelor,standard,none,11.4,87.3,7.8,61.0,65.0,61.0,pass
+S00210,male,South,high school,standard,completed,12.9,77.9,5.5,62.0,67.0,69.0,pass
+S00211,female,West,bachelor,free/reduced,completed,6.7,86.3,6.8,61.0,63.0,63.0,pass
+S00212,male,East,some college,standard,completed,18.5,88.8,6.9,62.0,70.0,74.0,pass
+S00213,male,West,master,standard,completed,6.3,89.8,,76.0,82.0,81.0,pass
+S00214,female,West,bachelor,standard,completed,9.8,91.8,6.3,59.0,67.0,65.0,pass
+S00215,male,East,high school,free/reduced,completed,12.5,95.4,4.3,68.0,52.0,53.0,fail
+S00216,female,North,bachelor,standard,completed,22.0,82.5,5.8,72.0,81.0,72.0,pass
+S00217,female,East,high school,standard,completed,9.9,82.5,6.9,64.0,74.0,76.0,pass
+S00218,female,North,some college,free/reduced,completed,8.7,99.6,7.1,54.0,67.0,62.0,pass
+S00219,female,East,bachelor,standard,completed,9.2,94.2,8.9,56.0,66.0,64.0,pass
+S00220,male,West,bachelor,standard,none,20.3,84.9,7.6,68.0,76.0,75.0,pass
+S00221,female,South,high school,standard,completed,0.0,87.1,7.1,54.0,62.0,54.0,fail
+S00222,female,South,high school,free/reduced,none,7.0,,7.0,37.0,57.0,51.0,fail
+S00223,male,North,bachelor,standard,completed,25.7,88.3,8.2,88.0,81.0,89.0,pass
+S00224,female,West,some college,standard,none,15.0,91.8,6.4,72.0,78.0,77.0,pass
+S00225,male,North,some college,standard,completed,6.5,100.0,6.8,71.0,63.0,61.0,pass
+S00226,female,North,high school,free/reduced,completed,11.8,89.5,5.8,60.0,61.0,59.0,pass
+S00227,male,North,high school,free/reduced,completed,12.3,93.3,8.6,64.0,63.0,67.0,pass
+S00228,male,North,bachelor,standard,none,16.2,74.5,7.4,71.0,68.0,71.0,pass
+S00229,male,South,high school,standard,completed,21.2,84.1,6.2,65.0,67.0,61.0,pass
+S00230,female,South,some college,free/reduced,completed,13.9,97.8,6.9,69.0,75.0,78.0,pass
+S00231,female,South,master,standard,completed,9.3,91.2,7.6,66.0,62.0,69.0,pass
+S00232,male,North,high school,standard,completed,15.9,52.9,6.7,44.0,48.0,47.0,fail
+S00233,female,North,bachelor,standard,none,8.5,93.4,6.4,53.0,64.0,56.0,fail
+S00234,male,South,high school,standard,none,6.8,100.0,6.3,57.0,57.0,58.0,fail
+S00235,female,North,bachelor,standard,none,3.2,72.0,7.4,52.0,59.0,58.0,fail
+S00236,male,East,bachelor,standard,completed,4.2,100.0,6.6,53.0,52.0,44.0,fail
+S00237,male,North,bachelor,standard,none,7.5,65.8,6.5,45.0,46.0,45.0,fail
+S00238,female,South,high school,standard,completed,6.1,95.5,5.5,54.0,55.0,66.0,fail
+S00239,female,South,some college,free/reduced,completed,13.6,87.9,7.1,67.0,77.0,75.0,pass
+S00240,male,South,bachelor,standard,none,6.0,69.2,6.8,50.0,47.0,44.0,fail
+S00241,female,North,high school,standard,none,0.0,91.6,6.6,53.0,54.0,50.0,fail
+S00242,male,North,high school,free/reduced,none,6.8,97.2,7.2,58.0,52.0,60.0,fail
+S00243,female,West,high school,standard,completed,9.6,90.9,7.8,58.0,58.0,62.0,fail
+S00244,male,North,master,free/reduced,none,9.0,92.7,7.8,59.0,62.0,67.0,pass
+S00245,male,South,bachelor,standard,none,19.6,84.7,7.6,75.0,69.0,70.0,pass
+S00246,female,South,some college,free/reduced,completed,8.9,73.1,6.7,65.0,62.0,66.0,pass
+S00247,male,South,bachelor,standard,none,16.4,93.5,6.4,58.0,56.0,53.0,fail
+S00248,female,South,some college,standard,completed,11.9,100.0,5.9,52.0,66.0,64.0,pass
+S00249,male,East,some college,standard,none,11.8,97.0,6.3,67.0,66.0,66.0,pass
+S00250,female,West,some college,standard,none,7.8,72.1,7.0,55.0,57.0,63.0,fail
+S00251,female,North,some college,standard,none,11.7,75.9,,37.0,37.0,39.0,fail
+S00252,female,South,high school,free/reduced,none,8.2,81.2,7.1,58.0,64.0,59.0,pass
+S00253,female,North,bachelor,free/reduced,none,12.9,75.3,5.9,50.0,52.0,53.0,fail
+S00254,female,South,bachelor,standard,completed,10.8,88.4,5.2,47.0,56.0,47.0,fail
+S00255,male,East,high school,free/reduced,none,7.3,91.1,7.9,30.0,35.0,23.0,fail
+S00256,female,North,some college,free/reduced,none,17.0,76.6,6.5,53.0,59.0,58.0,fail
+S00257,male,South,high school,free/reduced,none,14.1,94.2,6.1,59.0,60.0,57.0,fail
+S00258,female,West,master,free/reduced,none,9.8,92.8,5.8,50.0,62.0,58.0,fail
+S00259,female,North,master,free/reduced,completed,12.7,83.6,7.5,65.0,84.0,82.0,pass
+S00260,male,South,master,standard,none,11.6,86.6,8.5,63.0,51.0,60.0,fail
+S00261,male,East,high school,free/reduced,completed,7.7,72.4,6.6,39.0,40.0,43.0,fail
+S00262,female,North,high school,free/reduced,none,12.4,85.3,6.8,43.0,58.0,63.0,fail
+S00263,female,North,high school,standard,none,8.9,88.1,8.2,56.0,57.0,58.0,fail
+S00264,male,North,high school,standard,none,7.3,89.3,5.0,54.0,54.0,53.0,fail
+S00265,male,West,high school,standard,none,3.9,91.0,9.2,45.0,44.0,45.0,fail
+S00266,male,North,high school,free/reduced,completed,10.2,90.0,9.7,71.0,69.0,64.0,pass
+S00267,female,North,master,standard,none,14.8,85.9,4.0,57.0,60.0,63.0,pass
+S00268,female,North,high school,free/reduced,none,8.5,90.3,6.9,45.0,45.0,35.0,fail
+S00269,male,North,high school,free/reduced,completed,24.6,96.0,6.2,79.0,72.0,71.0,pass
+S00270,male,East,bachelor,free/reduced,completed,16.4,87.2,6.7,68.0,78.0,78.0,pass
+S00271,female,North,some college,standard,completed,18.5,90.5,6.5,71.0,74.0,70.0,pass
+S00272,female,East,bachelor,free/reduced,completed,16.0,86.5,7.9,67.0,73.0,68.0,pass
+S00273,female,East,some college,free/reduced,completed,21.3,82.8,6.9,77.0,86.0,91.0,pass
+S00274,male,West,bachelor,standard,completed,8.1,92.2,6.0,78.0,80.0,83.0,pass
+S00275,female,North,some college,free/reduced,completed,0.0,83.6,6.8,47.0,45.0,42.0,fail
+S00276,female,West,some college,standard,none,9.8,91.1,7.6,65.0,63.0,62.0,pass
+S00277,female,East,bachelor,standard,completed,14.8,88.2,5.7,81.0,80.0,73.0,pass
+S00278,male,North,some college,standard,none,12.8,85.6,5.2,59.0,64.0,62.0,pass
+S00279,female,East,high school,standard,completed,13.4,85.4,9.2,66.0,77.0,72.0,pass
+S00280,female,West,some college,standard,completed,18.6,83.9,6.3,61.0,65.0,56.0,pass
+S00281,female,North,high school,standard,none,13.9,74.8,6.8,42.0,60.0,58.0,fail
+S00282,female,West,bachelor,standard,completed,16.0,91.1,6.6,66.0,75.0,74.0,pass
+S00283,male,South,high school,standard,completed,7.3,89.9,7.6,51.0,49.0,55.0,fail
+S00284,female,East,high school,standard,none,6.5,94.8,9.0,48.0,58.0,54.0,fail
+S00285,female,West,high school,standard,none,20.1,83.7,7.6,66.0,69.0,66.0,pass
+S00286,male,South,bachelor,free/reduced,completed,12.5,100.0,5.3,73.0,68.0,76.0,pass
+S00287,female,West,high school,free/reduced,completed,8.9,85.0,5.5,56.0,56.0,54.0,fail
+S00288,male,South,bachelor,standard,none,8.9,81.0,6.6,43.0,46.0,47.0,fail
+S00289,male,East,bachelor,free/reduced,none,8.8,80.1,6.7,57.0,43.0,42.0,fail
+S00290,female,East,high school,standard,completed,8.5,74.1,5.1,41.0,38.0,42.0,fail
+S00291,male,North,bachelor,free/reduced,none,5.6,100.0,7.9,52.0,56.0,50.0,fail
+S00292,female,South,high school,standard,none,4.5,99.0,5.8,48.0,47.0,47.0,fail
+S00293,male,South,high school,free/reduced,none,11.0,92.8,,58.0,57.0,52.0,fail
+S00294,female,North,bachelor,free/reduced,none,9.0,80.8,9.0,51.0,58.0,52.0,fail
+S00295,male,North,master,free/reduced,none,17.5,100.0,6.7,70.0,74.0,78.0,pass
+S00296,male,South,high school,standard,completed,13.5,85.2,7.5,62.0,66.0,62.0,pass
+S00297,male,North,some college,standard,completed,13.3,85.8,5.6,57.0,58.0,60.0,fail
+S00298,female,North,high school,standard,completed,8.3,99.5,7.7,64.0,80.0,81.0,pass
+S00299,female,East,some college,free/reduced,none,11.4,93.3,6.5,64.0,63.0,62.0,pass
+S00300,female,East,some college,free/reduced,none,13.8,100.0,5.8,68.0,72.0,74.0,pass
+S00301,female,East,some college,free/reduced,none,15.6,90.0,6.7,60.0,59.0,60.0,fail
+S00302,male,South,some college,standard,none,11.5,84.8,6.5,65.0,69.0,68.0,pass
+S00303,female,West,high school,standard,none,17.4,83.1,6.6,63.0,63.0,64.0,pass
+S00304,male,East,bachelor,standard,none,12.0,73.2,8.0,60.0,70.0,75.0,pass
+S00305,male,North,bachelor,standard,none,16.0,85.8,6.1,57.0,59.0,57.0,fail
+S00306,female,North,bachelor,standard,none,9.6,97.2,8.9,55.0,71.0,63.0,pass
+S00307,female,East,high school,standard,completed,2.9,92.8,5.5,31.0,38.0,32.0,fail
+S00308,male,North,some college,free/reduced,completed,13.3,88.2,8.8,71.0,64.0,68.0,pass
+S00309,female,South,,standard,completed,15.6,80.0,5.9,63.0,73.0,75.0,pass
+S00310,female,West,high school,standard,completed,14.9,89.8,7.0,62.0,69.0,65.0,pass
+S00311,male,North,high school,standard,none,14.1,96.1,6.5,74.0,75.0,66.0,pass
+S00312,male,North,some college,free/reduced,none,10.3,91.4,6.6,50.0,45.0,43.0,fail
+S00313,female,West,bachelor,free/reduced,none,8.0,89.3,7.9,47.0,51.0,53.0,fail
+S00314,female,East,high school,standard,none,14.8,81.6,8.6,52.0,58.0,57.0,fail
+S00315,female,North,bachelor,standard,none,14.1,94.9,,57.0,61.0,63.0,pass
+S00316,male,West,some college,standard,none,9.2,62.9,6.6,55.0,59.0,55.0,fail
+S00317,male,West,bachelor,standard,none,17.5,91.1,7.2,87.0,75.0,81.0,pass
+S00318,male,South,some college,standard,none,7.6,100.0,6.1,52.0,49.0,51.0,fail
+S00319,male,East,some college,standard,completed,9.1,75.9,5.9,50.0,54.0,55.0,fail
+S00320,male,North,some college,free/reduced,completed,20.2,86.1,5.7,70.0,66.0,65.0,pass
+S00321,female,North,master,standard,completed,16.3,87.9,6.5,80.0,80.0,83.0,pass
+S00322,female,East,some college,free/reduced,completed,10.2,84.3,7.3,71.0,70.0,70.0,pass
+S00323,male,North,some college,standard,none,13.4,96.3,4.9,67.0,61.0,56.0,pass
+S00324,male,East,some college,free/reduced,none,12.8,91.8,6.9,50.0,48.0,49.0,fail
+S00325,male,West,bachelor,free/reduced,completed,0.0,89.2,8.7,37.0,46.0,47.0,fail
+S00326,female,North,high school,free/reduced,none,7.5,94.4,8.2,60.0,53.0,57.0,fail
+S00327,female,East,some college,standard,none,11.7,88.1,6.4,62.0,57.0,60.0,fail
+S00328,female,North,some college,standard,none,10.2,100.0,5.5,40.0,50.0,43.0,fail
+S00329,female,West,master,free/reduced,completed,13.2,89.2,7.5,69.0,68.0,64.0,pass
+S00330,male,North,some college,free/reduced,completed,17.6,89.6,4.5,82.0,71.0,72.0,pass
+S00331,male,East,some college,standard,none,10.4,,8.2,61.0,53.0,54.0,fail
+S00332,female,East,master,standard,completed,6.7,83.7,6.8,67.0,79.0,75.0,pass
+S00333,female,South,some college,standard,none,13.6,97.2,9.0,71.0,70.0,66.0,pass
+S00334,male,East,high school,free/reduced,none,10.4,77.3,5.1,36.0,48.0,40.0,fail
+S00335,female,East,high school,free/reduced,none,11.2,70.7,8.0,49.0,48.0,40.0,fail
+S00336,male,East,high school,standard,none,10.5,88.3,6.9,56.0,54.0,41.0,fail
+S00337,male,East,high school,standard,completed,23.2,99.0,6.6,77.0,69.0,70.0,pass
+S00338,female,West,some college,standard,none,0.8,88.3,5.5,33.0,38.0,46.0,fail
+S00339,female,South,bachelor,standard,completed,10.1,85.3,7.7,73.0,79.0,85.0,pass
+S00340,male,South,bachelor,standard,none,12.0,73.1,7.7,50.0,45.0,44.0,fail
+S00341,male,North,high school,free/reduced,completed,8.1,91.6,9.0,71.0,77.0,73.0,pass
+S00342,female,East,some college,standard,completed,16.5,93.3,8.1,76.0,73.0,66.0,pass
+S00343,male,South,high school,standard,completed,16.1,73.7,6.3,64.0,62.0,57.0,pass
+S00344,male,South,,standard,completed,11.8,97.1,5.9,77.0,77.0,71.0,pass
+S00345,male,North,high school,standard,completed,10.6,94.1,5.5,60.0,63.0,59.0,pass
+S00346,female,West,some college,standard,none,11.4,97.1,8.6,66.0,75.0,71.0,pass
+S00347,male,South,high school,standard,completed,11.5,92.7,6.1,43.0,43.0,46.0,fail
+S00348,male,East,some college,standard,completed,11.6,93.2,8.6,68.0,72.0,74.0,pass
+S00349,female,North,,free/reduced,none,11.1,92.2,7.6,35.0,36.0,36.0,fail
+S00350,female,West,bachelor,standard,none,13.3,94.9,7.4,54.0,71.0,68.0,pass
+S00351,male,North,high school,standard,none,15.8,73.4,6.7,72.0,57.0,55.0,pass
+S00352,female,North,master,standard,none,5.8,76.0,7.7,57.0,57.0,51.0,fail
+S00353,female,West,some college,free/reduced,none,6.7,82.1,7.0,37.0,42.0,34.0,fail
+S00354,female,West,bachelor,standard,none,3.3,87.0,6.6,30.0,45.0,45.0,fail
+S00355,male,North,bachelor,free/reduced,completed,16.3,91.1,7.8,62.0,66.0,65.0,pass
+S00356,male,South,master,free/reduced,none,13.3,90.6,6.8,65.0,69.0,59.0,pass
+S00357,female,East,high school,free/reduced,completed,14.5,96.9,6.1,57.0,57.0,54.0,fail
+S00358,male,West,high school,standard,none,4.9,97.2,7.7,49.0,53.0,47.0,fail
+S00359,female,South,high school,free/reduced,completed,20.9,,6.9,75.0,72.0,79.0,pass
+S00360,male,South,high school,standard,none,9.0,89.9,7.5,52.0,59.0,54.0,fail
+S00361,male,East,some college,standard,none,12.8,81.2,6.5,63.0,58.0,62.0,pass
+S00362,male,East,master,standard,none,16.3,86.5,,75.0,75.0,77.0,pass
+S00363,female,East,master,standard,completed,7.1,90.6,8.9,59.0,74.0,65.0,pass
+S00364,male,East,some college,standard,none,9.3,60.7,8.7,36.0,39.0,39.0,fail
+S00365,female,North,some college,standard,completed,12.9,100.0,8.0,76.0,80.0,79.0,pass
+S00366,male,West,bachelor,standard,none,26.3,92.5,6.6,77.0,62.0,68.0,pass
+S00367,female,West,master,standard,none,13.5,83.2,6.7,63.0,62.0,62.0,pass
+S00368,female,East,high school,standard,none,20.0,100.0,8.5,73.0,85.0,76.0,pass
+S00369,female,North,some college,free/reduced,completed,18.0,85.2,6.6,83.0,87.0,86.0,pass
+S00370,male,North,bachelor,standard,none,13.8,89.1,6.3,65.0,57.0,57.0,fail
+S00371,female,East,high school,standard,none,7.1,84.1,9.1,57.0,59.0,59.0,fail
+S00372,male,North,some college,standard,none,17.3,100.0,6.9,61.0,49.0,57.0,fail
+S00373,female,West,master,standard,none,4.5,87.2,8.9,54.0,62.0,63.0,fail
+S00374,female,South,master,standard,none,20.0,89.2,5.5,71.0,68.0,71.0,pass
+S00375,male,East,master,standard,completed,13.0,97.6,,82.0,87.0,88.0,pass
+S00376,female,West,bachelor,standard,none,0.0,92.7,9.3,48.0,54.0,53.0,fail
+S00377,male,South,high school,standard,none,10.3,87.6,7.0,54.0,51.0,58.0,fail
+S00378,male,South,high school,standard,completed,15.3,96.9,6.7,73.0,79.0,78.0,pass
+S00379,female,East,some college,standard,none,10.8,100.0,5.7,50.0,61.0,60.0,fail
+S00380,female,East,some college,standard,none,15.6,90.5,8.2,51.0,63.0,65.0,fail
+S00381,female,South,some college,standard,completed,7.7,88.9,6.2,77.0,75.0,73.0,pass
+S00382,male,East,some college,standard,completed,5.5,89.4,6.9,46.0,51.0,45.0,fail
+S00383,male,West,some college,standard,completed,11.6,98.5,5.6,68.0,58.0,62.0,pass
+S00384,female,South,bachelor,standard,none,12.2,83.2,8.7,64.0,62.0,62.0,pass
+S00385,female,North,high school,standard,completed,10.3,85.8,8.3,62.0,67.0,61.0,pass
+S00386,female,South,high school,standard,none,18.1,75.7,7.0,62.0,64.0,65.0,pass
+S00387,female,South,high school,standard,completed,7.7,78.5,5.7,51.0,56.0,60.0,fail
+S00388,male,North,high school,free/reduced,completed,13.6,83.9,8.7,53.0,59.0,54.0,fail
+S00389,male,North,bachelor,standard,completed,12.3,87.6,6.6,59.0,66.0,67.0,pass
+S00390,female,East,some college,standard,none,4.2,100.0,5.8,65.0,69.0,57.0,pass
+S00391,male,South,high school,standard,none,5.4,92.3,5.1,53.0,45.0,43.0,fail
+S00392,female,West,bachelor,free/reduced,completed,12.1,80.7,6.3,71.0,70.0,75.0,pass
+S00393,female,North,some college,standard,none,21.9,82.2,5.4,60.0,74.0,70.0,pass
+S00394,male,North,high school,standard,none,14.9,99.0,6.3,61.0,62.0,62.0,pass
+S00395,male,East,high school,free/reduced,completed,3.4,97.0,7.8,44.0,50.0,52.0,fail
+S00396,male,West,high school,standard,completed,0.0,88.2,6.6,43.0,38.0,30.0,fail
+S00397,female,North,bachelor,free/reduced,none,15.7,84.5,7.4,65.0,58.0,60.0,pass
+S00398,female,North,high school,standard,none,11.5,97.0,6.2,55.0,51.0,53.0,fail
+S00399,female,North,high school,standard,none,17.7,80.1,7.1,71.0,75.0,81.0,pass
+S00400,female,South,high school,standard,none,7.6,91.1,9.1,51.0,49.0,43.0,fail
+S00401,male,South,some college,standard,none,13.8,100.0,,67.0,62.0,60.0,pass
+S00402,male,North,high school,free/reduced,completed,16.2,89.6,,67.0,60.0,56.0,pass
+S00403,female,North,bachelor,standard,completed,9.8,81.8,5.3,71.0,76.0,69.0,pass
+S00404,male,South,high school,free/reduced,none,9.9,91.3,8.7,49.0,43.0,50.0,fail
+S00405,female,West,some college,standard,none,12.1,84.2,6.5,63.0,65.0,64.0,pass
+S00406,male,East,some college,standard,completed,14.7,76.8,8.2,80.0,69.0,69.0,pass
+S00407,female,South,some college,free/reduced,completed,11.9,93.6,6.9,60.0,67.0,63.0,pass
+S00408,female,North,high school,standard,completed,16.9,96.9,7.7,61.0,60.0,59.0,pass
+S00409,male,North,bachelor,free/reduced,none,9.7,85.5,7.7,52.0,47.0,44.0,fail
+S00410,female,North,bachelor,standard,completed,5.4,85.0,6.5,68.0,60.0,56.0,pass
+S00411,female,East,high school,free/reduced,none,21.9,80.3,8.2,55.0,61.0,59.0,fail
+S00412,female,West,high school,standard,none,9.0,86.8,6.2,52.0,61.0,57.0,fail
+S00413,female,West,master,standard,completed,9.2,83.5,7.9,66.0,71.0,66.0,pass
+S00414,female,West,some college,free/reduced,none,11.7,79.9,6.6,56.0,53.0,55.0,fail
+S00415,female,West,high school,standard,none,12.3,100.0,7.4,61.0,65.0,66.0,pass
+S00416,male,West,high school,standard,none,10.1,91.7,6.5,57.0,42.0,42.0,fail
+S00417,male,North,,standard,none,11.9,92.6,7.1,59.0,48.0,50.0,fail
+S00418,female,North,bachelor,free/reduced,none,11.8,95.1,5.8,64.0,67.0,74.0,pass
+S00419,female,South,some college,standard,completed,12.9,94.2,7.3,70.0,70.0,76.0,pass
+S00420,male,East,master,free/reduced,none,0.2,84.7,7.0,23.0,25.0,20.0,fail
+S00421,male,North,some college,free/reduced,none,21.4,90.2,6.4,75.0,76.0,71.0,pass
+S00422,male,West,high school,standard,completed,11.3,85.8,6.9,51.0,54.0,50.0,fail
+S00423,male,East,some college,standard,none,14.9,91.5,7.1,68.0,66.0,71.0,pass
+S00424,male,South,some college,free/reduced,completed,5.1,,6.3,58.0,57.0,57.0,fail
+S00425,female,North,high school,standard,none,9.6,84.9,6.9,55.0,55.0,55.0,fail
+S00426,female,North,high school,standard,none,8.6,77.4,5.9,55.0,53.0,62.0,fail
+S00427,male,North,some college,free/reduced,none,19.3,89.2,9.6,72.0,68.0,69.0,pass
+S00428,male,West,bachelor,standard,completed,9.1,86.4,8.2,77.0,76.0,79.0,pass
+S00429,female,East,high school,standard,none,15.8,72.9,7.3,53.0,55.0,56.0,fail
+S00430,male,East,some college,free/reduced,completed,8.7,92.1,8.3,58.0,72.0,65.0,pass
+S00431,female,North,some college,standard,none,9.7,95.7,,59.0,58.0,63.0,pass
+S00432,male,South,some college,standard,none,10.8,100.0,4.2,59.0,54.0,51.0,fail
+S00433,male,South,bachelor,standard,none,18.4,84.9,6.6,71.0,71.0,79.0,pass
+S00434,female,East,bachelor,free/reduced,none,2.6,83.7,5.5,40.0,41.0,38.0,fail
+S00435,female,East,bachelor,free/reduced,none,5.4,79.1,6.7,53.0,63.0,60.0,fail
+S00436,female,North,high school,standard,none,2.3,89.7,7.2,57.0,66.0,59.0,pass
+S00437,male,West,some college,standard,none,6.6,89.6,8.0,52.0,53.0,50.0,fail
+S00438,male,North,some college,standard,completed,7.9,81.5,5.7,67.0,59.0,57.0,pass
+S00439,female,West,high school,standard,none,3.9,86.6,7.4,48.0,56.0,45.0,fail
+S00440,female,North,high school,standard,none,8.3,72.2,7.0,32.0,38.0,38.0,fail
+S00441,male,North,high school,free/reduced,none,1.9,95.4,7.4,35.0,30.0,29.0,fail
+S00442,female,West,some college,standard,none,6.9,81.8,6.4,55.0,60.0,62.0,fail
+S00443,female,North,some college,free/reduced,none,18.0,87.7,,61.0,73.0,73.0,pass
+S00444,female,South,high school,standard,completed,14.0,76.6,6.9,62.0,67.0,62.0,pass
+S00445,male,South,bachelor,standard,none,12.9,83.3,9.0,58.0,63.0,62.0,pass
+S00446,male,North,master,standard,completed,7.0,85.8,6.1,41.0,42.0,42.0,fail
+S00447,female,East,high school,standard,none,4.3,87.9,7.8,43.0,43.0,50.0,fail
+S00448,male,West,master,free/reduced,none,6.3,91.8,6.9,53.0,50.0,46.0,fail
+S00449,male,West,high school,free/reduced,completed,11.8,99.5,6.6,75.0,65.0,63.0,pass
+S00450,female,South,master,free/reduced,none,16.3,93.9,7.7,79.0,82.0,75.0,pass
+S00451,male,South,master,standard,none,16.5,95.7,,76.0,80.0,72.0,pass
+S00452,male,North,high school,free/reduced,completed,15.2,99.6,4.1,58.0,65.0,66.0,pass
+S00453,female,North,bachelor,standard,completed,8.3,92.6,3.6,48.0,47.0,48.0,fail
+S00454,female,North,,free/reduced,completed,12.1,87.7,8.4,77.0,76.0,80.0,pass
+S00455,male,West,master,standard,none,10.4,96.1,8.4,76.0,70.0,74.0,pass
+S00456,male,West,master,standard,none,11.0,96.6,9.1,79.0,74.0,84.0,pass
+S00457,female,East,some college,standard,completed,22.2,93.2,7.0,89.0,97.0,96.0,pass
+S00458,male,South,high school,standard,completed,3.2,76.4,5.6,34.0,36.0,34.0,fail
+S00459,male,South,bachelor,standard,none,10.8,81.3,6.5,64.0,56.0,50.0,fail
+S00460,female,South,some college,free/reduced,none,18.1,85.8,7.0,52.0,61.0,63.0,fail
+S00461,male,South,some college,free/reduced,none,4.7,94.2,5.9,44.0,40.0,43.0,fail
+S00462,female,South,some college,free/reduced,none,8.8,87.8,8.8,57.0,60.0,60.0,fail
+S00463,male,North,some college,standard,completed,9.4,97.1,9.5,66.0,62.0,59.0,pass
+S00464,female,North,high school,standard,none,10.9,98.5,,60.0,71.0,70.0,pass
+S00465,female,West,,standard,none,4.0,97.6,,49.0,49.0,48.0,fail
+S00466,male,South,high school,standard,none,15.0,97.6,5.6,58.0,46.0,50.0,fail
+S00467,female,West,bachelor,standard,none,15.3,79.7,8.7,56.0,63.0,59.0,fail
+S00468,male,North,bachelor,standard,none,14.5,91.9,,60.0,65.0,69.0,pass
+S00469,female,East,some college,standard,none,7.6,83.1,6.7,50.0,49.0,55.0,fail
+S00470,male,North,some college,standard,none,12.4,74.8,7.5,58.0,57.0,52.0,fail
+S00471,male,North,high school,standard,completed,7.5,85.7,6.4,61.0,46.0,52.0,fail
+S00472,male,North,master,free/reduced,none,10.3,98.6,7.2,60.0,60.0,46.0,fail
+S00473,female,North,bachelor,standard,none,22.8,91.7,5.4,77.0,86.0,86.0,pass
+S00474,female,West,some college,free/reduced,none,12.5,100.0,8.2,58.0,60.0,53.0,fail
+S00475,male,South,high school,standard,none,6.1,89.4,6.9,64.0,53.0,52.0,fail
+S00476,male,East,high school,free/reduced,none,12.9,100.0,8.3,66.0,60.0,54.0,pass
+S00477,male,South,some college,free/reduced,none,5.2,89.4,6.8,41.0,49.0,47.0,fail
+S00478,female,South,master,free/reduced,none,6.0,88.2,6.9,49.0,49.0,52.0,fail
+S00479,male,South,bachelor,free/reduced,none,6.8,77.8,5.7,47.0,49.0,40.0,fail
+S00480,female,North,high school,free/reduced,completed,9.8,96.9,7.8,60.0,62.0,62.0,pass
+S00481,female,West,bachelor,standard,none,16.7,84.0,6.0,62.0,62.0,60.0,pass
+S00482,male,West,some college,standard,none,14.9,82.8,6.5,61.0,56.0,66.0,pass
+S00483,female,East,bachelor,standard,none,14.6,98.2,7.0,58.0,62.0,63.0,pass
+S00484,male,South,high school,standard,none,6.5,97.3,7.1,56.0,63.0,56.0,fail
+S00485,female,North,some college,standard,none,9.3,97.1,5.1,47.0,63.0,56.0,fail
+S00486,female,West,master,standard,none,13.4,85.1,6.7,68.0,74.0,78.0,pass
+S00487,female,South,high school,standard,none,8.9,87.6,7.9,49.0,56.0,58.0,fail
+S00488,male,North,bachelor,standard,none,10.6,87.5,6.6,77.0,68.0,65.0,pass
+S00489,male,South,,standard,completed,14.2,94.3,6.8,69.0,67.0,65.0,pass
+S00490,male,East,high school,standard,completed,10.3,100.0,7.2,63.0,47.0,49.0,fail
+S00491,male,East,high school,free/reduced,completed,13.1,90.9,6.9,59.0,55.0,54.0,fail
+S00492,male,East,bachelor,free/reduced,none,20.0,100.0,5.9,60.0,66.0,57.0,pass
+S00493,male,East,high school,standard,none,11.1,95.2,7.0,57.0,43.0,42.0,fail
+S00494,male,North,high school,standard,none,17.9,86.1,8.1,70.0,68.0,75.0,pass
+S00495,female,West,some college,standard,none,14.8,94.6,5.8,61.0,67.0,64.0,pass
+S00496,female,South,bachelor,standard,none,4.7,100.0,6.6,52.0,55.0,52.0,fail
+S00497,female,East,high school,free/reduced,none,6.5,100.0,5.5,38.0,46.0,46.0,fail
+S00498,female,North,high school,standard,none,7.8,97.5,,52.0,55.0,62.0,fail
+S00499,male,West,bachelor,free/reduced,none,7.7,88.2,6.9,68.0,66.0,65.0,pass
+S00500,female,North,some college,standard,none,11.5,86.3,6.1,55.0,63.0,63.0,pass
+S00501,female,North,bachelor,free/reduced,completed,15.1,92.6,7.1,63.0,64.0,60.0,pass
+S00502,male,South,some college,standard,none,18.3,100.0,,81.0,74.0,73.0,pass
+S00503,male,North,master,standard,completed,13.5,91.5,5.9,70.0,75.0,72.0,pass
+S00504,male,North,bachelor,free/reduced,none,9.8,91.6,5.4,66.0,65.0,63.0,pass
+S00505,female,East,high school,standard,none,1.6,88.4,5.8,44.0,36.0,36.0,fail
+S00506,female,South,bachelor,free/reduced,none,12.4,85.4,8.5,59.0,71.0,73.0,pass
+S00507,male,West,some college,standard,none,12.1,86.7,6.2,61.0,69.0,64.0,pass
+S00508,female,South,high school,standard,none,12.9,89.1,7.5,57.0,61.0,59.0,fail
+S00509,female,East,,standard,none,22.5,100.0,6.1,73.0,72.0,73.0,pass
+S00510,female,South,bachelor,free/reduced,completed,18.2,86.1,7.8,78.0,77.0,74.0,pass
+S00511,male,East,high school,standard,none,15.9,88.4,5.9,71.0,65.0,69.0,pass
+S00512,male,East,high school,free/reduced,none,7.2,81.1,7.0,29.0,40.0,38.0,fail
+S00513,male,South,high school,free/reduced,completed,9.4,93.7,7.1,50.0,45.0,46.0,fail
+S00514,male,West,some college,free/reduced,none,11.5,98.9,9.6,38.0,43.0,35.0,fail
+S00515,male,South,some college,standard,none,8.1,100.0,7.7,67.0,60.0,59.0,pass
+S00516,female,North,some college,free/reduced,none,14.5,89.6,6.3,50.0,58.0,59.0,fail
+S00517,male,East,high school,free/reduced,none,13.8,92.6,7.8,54.0,59.0,65.0,fail
+S00518,female,West,high school,standard,none,6.6,86.8,9.4,42.0,46.0,46.0,fail
+S00519,female,North,some college,standard,none,18.0,92.2,5.2,61.0,64.0,66.0,pass
+S00520,male,South,some college,standard,completed,12.5,90.5,6.1,63.0,58.0,55.0,fail
+S00521,female,West,bachelor,standard,none,3.4,88.5,6.7,45.0,41.0,42.0,fail
+S00522,female,East,high school,free/reduced,none,11.7,89.1,6.5,55.0,59.0,62.0,fail
+S00523,female,West,high school,standard,none,13.4,91.6,6.6,61.0,65.0,61.0,pass
+S00524,male,South,high school,standard,completed,16.9,85.6,5.6,80.0,90.0,91.0,pass
+S00525,female,East,some college,standard,completed,10.3,86.1,8.5,65.0,76.0,74.0,pass
+S00526,female,South,some college,standard,completed,16.1,100.0,5.4,80.0,91.0,87.0,pass
+S00527,male,West,bachelor,standard,completed,12.9,100.0,6.8,71.0,61.0,61.0,pass
+S00528,female,South,some college,free/reduced,completed,5.4,78.4,8.2,40.0,47.0,40.0,fail
+S00529,male,East,some college,standard,none,4.9,77.9,7.0,41.0,47.0,53.0,fail
+S00530,male,South,some college,standard,completed,17.6,80.3,5.9,63.0,61.0,62.0,pass
+S00531,male,East,high school,free/reduced,none,18.0,87.2,5.5,62.0,58.0,60.0,pass
+S00532,female,East,some college,standard,none,13.6,95.2,6.7,54.0,66.0,61.0,pass
+S00533,female,South,high school,standard,completed,19.5,92.7,6.2,57.0,64.0,62.0,pass
+S00534,female,West,some college,standard,none,17.3,89.4,7.2,75.0,84.0,83.0,pass
+S00535,male,South,high school,free/reduced,none,15.4,92.2,5.5,59.0,47.0,51.0,fail
+S00536,female,East,bachelor,free/reduced,none,7.4,82.5,7.9,33.0,46.0,46.0,fail
+S00537,female,South,master,standard,none,20.7,86.0,7.1,76.0,84.0,80.0,pass
+S00538,female,South,high school,standard,completed,14.7,87.8,7.2,59.0,68.0,60.0,pass
+S00539,male,South,some college,standard,none,10.1,75.3,8.6,71.0,64.0,64.0,pass
+S00540,female,North,bachelor,standard,completed,8.7,78.7,6.5,57.0,59.0,50.0,fail
+S00541,male,North,high school,standard,none,13.3,79.0,6.2,47.0,51.0,50.0,fail
+S00542,female,East,bachelor,free/reduced,completed,3.6,94.1,6.4,59.0,62.0,57.0,fail
+S00543,female,East,some college,free/reduced,none,15.5,90.0,6.8,69.0,68.0,69.0,pass
+S00544,female,East,master,standard,completed,7.2,92.9,6.9,63.0,67.0,76.0,pass
+S00545,male,North,master,free/reduced,none,13.9,73.3,6.1,49.0,59.0,50.0,fail
+S00546,female,South,high school,free/reduced,none,9.4,76.1,4.8,46.0,48.0,57.0,fail
+S00547,female,North,some college,standard,none,10.7,93.3,,66.0,61.0,61.0,pass
+S00548,male,East,some college,standard,none,8.2,65.8,7.4,58.0,46.0,49.0,fail
+S00549,male,West,high school,free/reduced,none,11.2,97.8,7.1,53.0,55.0,49.0,fail
+S00550,male,North,high school,standard,completed,21.4,73.4,8.3,73.0,64.0,68.0,pass
+S00551,male,East,master,free/reduced,completed,18.9,94.7,9.2,78.0,76.0,80.0,pass
+S00552,female,North,high school,standard,completed,13.8,80.9,7.8,63.0,68.0,67.0,pass
+S00553,male,North,some college,standard,none,11.9,96.4,8.5,60.0,65.0,55.0,pass
+S00554,female,North,bachelor,free/reduced,none,16.2,100.0,7.8,80.0,79.0,78.0,pass
+S00555,male,North,high school,standard,completed,17.6,,8.9,66.0,58.0,62.0,pass
+S00556,male,East,some college,standard,completed,7.9,93.6,9.0,81.0,79.0,76.0,pass
+S00557,male,West,master,standard,none,11.6,73.5,8.0,57.0,63.0,66.0,pass
+S00558,male,North,some college,standard,completed,2.9,91.4,7.8,62.0,60.0,63.0,pass
+S00559,male,South,high school,standard,none,17.6,86.3,6.8,65.0,50.0,52.0,fail
+S00560,male,East,high school,standard,completed,22.3,89.0,7.0,61.0,73.0,77.0,pass
+S00561,male,West,master,standard,completed,12.4,80.7,6.6,60.0,69.0,68.0,pass
+S00562,female,East,high school,standard,completed,1.4,94.2,7.7,56.0,67.0,62.0,pass
+S00563,female,North,some college,standard,none,15.0,76.4,6.2,62.0,65.0,65.0,pass
+S00564,female,East,high school,free/reduced,none,7.5,97.9,6.8,42.0,45.0,47.0,fail
+S00565,male,South,some college,standard,none,8.7,84.7,4.4,35.0,34.0,24.0,fail
+S00566,female,West,master,standard,completed,15.1,76.8,8.9,63.0,65.0,63.0,pass
+S00567,female,South,some college,standard,none,13.3,100.0,6.8,76.0,84.0,76.0,pass
+S00568,female,East,master,standard,completed,9.6,87.5,7.5,51.0,67.0,70.0,pass
+S00569,male,North,high school,free/reduced,completed,8.8,100.0,8.6,80.0,70.0,77.0,pass
+S00570,male,South,some college,standard,none,12.6,97.8,7.3,62.0,55.0,59.0,fail
+S00571,male,West,bachelor,standard,none,10.0,81.6,8.6,58.0,60.0,58.0,fail
+S00572,female,East,some college,free/reduced,completed,6.5,87.3,5.6,54.0,59.0,54.0,fail
+S00573,female,South,high school,free/reduced,none,10.3,89.0,9.6,50.0,52.0,49.0,fail
+S00574,female,West,bachelor,free/reduced,none,13.7,100.0,8.2,71.0,84.0,89.0,pass
+S00575,female,West,some college,free/reduced,none,11.1,91.5,7.2,57.0,65.0,59.0,pass
+S00576,female,South,some college,free/reduced,none,4.9,89.4,8.6,46.0,60.0,47.0,fail
+S00577,male,South,master,standard,completed,16.9,86.4,5.7,73.0,71.0,75.0,pass
+S00578,male,South,high school,standard,none,0.0,,6.7,41.0,36.0,45.0,fail
+S00579,male,East,high school,standard,none,9.8,98.4,8.6,67.0,69.0,76.0,pass
+S00580,female,South,high school,standard,none,8.9,88.0,4.9,54.0,49.0,53.0,fail
+S00581,female,North,some college,standard,none,12.7,84.8,7.6,71.0,75.0,79.0,pass
+S00582,male,West,high school,standard,none,14.8,83.5,7.6,59.0,54.0,55.0,fail
+S00583,female,West,bachelor,free/reduced,completed,17.6,83.6,9.2,70.0,83.0,73.0,pass
+S00584,female,West,high school,free/reduced,none,8.4,76.8,5.3,43.0,47.0,47.0,fail
+S00585,female,West,bachelor,free/reduced,none,14.9,82.0,8.8,56.0,54.0,57.0,fail
+S00586,male,East,high school,standard,completed,13.0,100.0,6.4,71.0,73.0,70.0,pass
+S00587,male,East,,standard,none,3.4,86.3,6.5,39.0,42.0,43.0,fail
+S00588,female,East,high school,standard,completed,21.5,93.6,5.7,69.0,74.0,68.0,pass
+S00589,male,South,bachelor,standard,none,4.8,68.2,5.8,50.0,50.0,45.0,fail
+S00590,male,South,some college,free/reduced,none,14.1,92.5,7.4,69.0,65.0,71.0,pass
+S00591,male,North,some college,free/reduced,none,13.9,86.7,5.8,55.0,59.0,65.0,fail
+S00592,male,East,bachelor,free/reduced,completed,13.4,84.1,7.8,59.0,67.0,66.0,pass
+S00593,female,North,some college,free/reduced,completed,9.5,89.4,6.3,52.0,64.0,62.0,fail
+S00594,male,North,high school,free/reduced,none,16.1,84.0,5.7,52.0,60.0,54.0,fail
+S00595,female,East,master,standard,none,4.2,71.0,6.4,50.0,53.0,53.0,fail
+S00596,male,South,high school,standard,none,11.7,95.4,7.4,45.0,47.0,57.0,fail
+S00597,male,North,high school,standard,none,9.2,89.9,6.7,72.0,69.0,64.0,pass
+S00598,male,West,some college,standard,completed,8.6,85.5,7.0,57.0,52.0,53.0,fail
+S00599,male,West,high school,standard,completed,14.1,80.3,7.8,63.0,58.0,61.0,pass
+S00600,male,North,high school,standard,completed,17.4,76.2,8.2,71.0,72.0,72.0,pass
+S00601,male,North,bachelor,free/reduced,none,10.3,89.8,6.7,65.0,69.0,76.0,pass
+S00602,male,South,high school,standard,completed,15.9,100.0,5.9,56.0,61.0,69.0,pass
+S00603,male,East,bachelor,free/reduced,none,12.2,89.6,7.1,69.0,66.0,63.0,pass
+S00604,female,West,master,free/reduced,none,7.5,76.9,7.5,53.0,56.0,58.0,fail
+S00605,male,North,,standard,completed,10.7,89.8,5.4,66.0,64.0,64.0,pass
+S00606,male,East,bachelor,free/reduced,none,10.5,87.6,6.0,60.0,66.0,62.0,pass
+S00607,female,North,bachelor,standard,completed,8.5,94.9,6.2,70.0,69.0,71.0,pass
+S00608,male,South,master,standard,completed,14.1,92.9,6.8,67.0,68.0,71.0,pass
+S00609,male,West,high school,standard,completed,13.2,64.1,6.2,65.0,62.0,62.0,pass
+S00610,male,North,high school,free/reduced,none,4.0,92.4,7.8,45.0,32.0,28.0,fail
+S00611,male,North,some college,standard,none,3.7,80.0,5.2,47.0,49.0,45.0,fail
+S00612,female,South,some college,standard,completed,14.1,76.6,5.3,53.0,54.0,53.0,fail
+S00613,male,East,high school,free/reduced,completed,7.9,86.5,6.6,44.0,45.0,44.0,fail
+S00614,female,West,some college,free/reduced,none,13.5,91.3,,39.0,54.0,52.0,fail
+S00615,male,West,high school,standard,completed,15.9,74.9,5.4,74.0,69.0,69.0,pass
+S00616,male,North,master,standard,none,5.6,93.6,6.3,40.0,42.0,46.0,fail
+S00617,female,North,,standard,none,4.9,94.1,6.6,46.0,54.0,48.0,fail
+S00618,female,East,high school,free/reduced,completed,20.4,88.4,6.6,64.0,69.0,64.0,pass
+S00619,female,North,high school,standard,none,13.8,81.1,7.2,57.0,53.0,59.0,fail
+S00620,female,West,high school,standard,none,9.9,80.2,6.3,57.0,60.0,59.0,fail
+S00621,female,East,high school,standard,completed,7.3,96.2,8.6,62.0,70.0,68.0,pass
+S00622,female,North,high school,standard,completed,9.4,75.9,7.5,64.0,73.0,69.0,pass
+S00623,female,West,high school,standard,completed,6.0,96.5,,63.0,65.0,70.0,pass
+S00624,female,North,high school,standard,none,16.4,86.7,7.1,54.0,61.0,64.0,fail
+S00625,male,South,some college,standard,completed,8.1,87.2,7.1,73.0,69.0,74.0,pass
+S00626,female,East,some college,standard,none,17.5,74.3,8.3,55.0,60.0,58.0,fail
+S00627,female,South,high school,standard,none,10.0,86.8,6.3,65.0,62.0,57.0,pass
+S00628,female,East,high school,standard,none,6.8,92.9,7.8,49.0,50.0,57.0,fail
+S00629,male,East,high school,free/reduced,completed,9.9,77.3,7.0,54.0,53.0,54.0,fail
+S00630,female,West,high school,free/reduced,completed,0.0,92.0,8.6,45.0,53.0,50.0,fail
+S00631,male,West,high school,standard,completed,11.4,88.7,8.4,75.0,70.0,76.0,pass
+S00632,female,South,bachelor,free/reduced,completed,11.1,82.8,,64.0,66.0,65.0,pass
+S00633,female,North,master,standard,none,16.1,94.8,6.7,72.0,72.0,77.0,pass
+S00634,female,East,master,standard,none,2.6,70.4,7.6,49.0,53.0,57.0,fail
+S00635,female,West,some college,free/reduced,none,17.8,90.8,6.8,67.0,73.0,67.0,pass
+S00636,male,South,some college,free/reduced,none,16.1,100.0,8.8,81.0,72.0,73.0,pass
+S00637,female,South,high school,free/reduced,none,18.3,99.5,7.1,74.0,76.0,77.0,pass
+S00638,female,South,bachelor,standard,completed,11.7,91.1,6.6,72.0,80.0,86.0,pass
+S00639,male,North,bachelor,free/reduced,completed,17.1,85.6,6.5,81.0,72.0,70.0,pass
+S00640,male,East,bachelor,standard,completed,4.6,82.9,5.7,51.0,35.0,43.0,fail
+S00641,male,South,,standard,none,15.6,85.6,7.6,61.0,61.0,63.0,pass
+S00642,male,East,some college,standard,none,8.1,92.4,6.1,51.0,41.0,37.0,fail
+S00643,male,West,bachelor,free/reduced,none,3.7,81.5,8.2,46.0,44.0,45.0,fail
+S00644,female,West,bachelor,standard,none,6.4,94.1,5.6,61.0,68.0,66.0,pass
+S00645,male,South,high school,free/reduced,none,12.0,100.0,7.1,58.0,59.0,53.0,fail
+S00646,female,South,master,standard,none,7.9,87.5,8.3,64.0,70.0,67.0,pass
+S00647,female,East,high school,free/reduced,none,13.9,77.2,4.6,50.0,61.0,63.0,fail
+S00648,male,West,master,free/reduced,completed,3.0,77.2,9.2,39.0,48.0,45.0,fail
+S00649,male,South,bachelor,free/reduced,none,1.4,94.2,6.5,42.0,39.0,37.0,fail
+S00650,male,West,high school,standard,none,18.9,87.5,7.2,70.0,63.0,65.0,pass
+S00651,female,North,bachelor,standard,none,16.5,95.0,,52.0,58.0,55.0,fail
+S00652,male,West,high school,standard,none,6.8,83.7,7.8,59.0,35.0,39.0,fail
+S00653,female,North,bachelor,standard,none,12.0,94.6,7.3,71.0,72.0,76.0,pass
+S00654,male,North,bachelor,standard,none,17.1,86.7,8.1,75.0,78.0,78.0,pass
+S00655,male,South,some college,standard,none,14.1,82.1,7.6,61.0,63.0,58.0,pass
+S00656,male,North,bachelor,standard,none,12.7,84.8,8.9,71.0,69.0,67.0,pass
+S00657,male,North,high school,standard,completed,17.5,78.4,7.6,69.0,66.0,68.0,pass
+S00658,male,North,high school,standard,none,8.3,100.0,9.2,66.0,62.0,66.0,pass
+S00659,female,South,some college,free/reduced,none,12.2,87.2,8.0,56.0,63.0,65.0,pass
+S00660,female,East,high school,standard,none,11.9,93.2,5.0,53.0,60.0,65.0,fail
+S00661,female,North,some college,free/reduced,none,10.6,83.7,9.9,60.0,53.0,53.0,fail
+S00662,male,East,high school,free/reduced,none,10.1,79.6,6.4,56.0,52.0,57.0,fail
+S00663,female,West,some college,standard,completed,12.4,86.1,8.6,76.0,79.0,73.0,pass
+S00664,female,North,some college,free/reduced,none,12.2,96.8,7.0,69.0,74.0,73.0,pass
+S00665,male,North,bachelor,standard,completed,6.8,83.8,8.2,63.0,59.0,54.0,fail
+S00666,male,West,high school,free/reduced,none,16.0,81.0,6.2,57.0,47.0,48.0,fail
+S00667,male,West,bachelor,standard,none,7.1,89.2,7.7,68.0,55.0,71.0,pass
+S00668,male,South,some college,standard,none,10.9,92.0,6.7,68.0,63.0,64.0,pass
+S00669,male,West,high school,standard,none,10.5,100.0,8.7,62.0,59.0,57.0,fail
+S00670,female,North,some college,standard,none,13.8,90.8,7.5,61.0,65.0,64.0,pass
+S00671,male,South,some college,free/reduced,completed,1.4,93.2,8.0,58.0,50.0,49.0,fail
+S00672,male,East,high school,free/reduced,completed,16.5,93.8,4.6,64.0,52.0,50.0,fail
+S00673,male,North,some college,free/reduced,completed,8.6,78.8,6.9,54.0,60.0,68.0,pass
+S00674,female,East,high school,free/reduced,none,18.1,80.3,7.5,66.0,84.0,83.0,pass
+S00675,male,South,some college,free/reduced,completed,9.6,79.3,7.2,73.0,71.0,71.0,pass
+S00676,male,East,some college,standard,none,11.8,77.3,8.1,54.0,63.0,61.0,fail
+S00677,male,South,some college,free/reduced,completed,21.6,94.4,6.6,71.0,68.0,66.0,pass
+S00678,female,South,bachelor,standard,completed,10.6,90.3,7.1,70.0,64.0,71.0,pass
+S00679,male,North,high school,standard,completed,18.2,88.6,,88.0,84.0,87.0,pass
+S00680,male,North,master,standard,completed,12.2,67.3,4.5,54.0,44.0,36.0,fail
+S00681,male,East,bachelor,free/reduced,completed,14.1,100.0,7.6,68.0,77.0,84.0,pass
+S00682,female,North,master,standard,none,12.3,80.8,6.6,68.0,81.0,78.0,pass
+S00683,male,North,bachelor,standard,completed,16.2,100.0,6.0,79.0,80.0,81.0,pass
+S00684,male,North,high school,standard,none,8.6,76.4,7.4,66.0,68.0,72.0,pass
+S00685,female,North,some college,standard,completed,7.1,81.5,8.4,49.0,51.0,54.0,fail
+S00686,male,West,high school,standard,completed,8.8,70.4,8.1,50.0,48.0,51.0,fail
+S00687,female,South,bachelor,free/reduced,none,12.5,90.9,6.9,66.0,79.0,73.0,pass
+S00688,male,West,some college,free/reduced,none,10.9,79.2,8.0,55.0,46.0,41.0,fail
+S00689,female,North,high school,standard,none,15.6,79.4,8.0,57.0,62.0,62.0,pass
+S00690,male,East,master,standard,none,18.5,77.0,6.9,72.0,62.0,70.0,pass
+S00691,male,South,high school,standard,none,7.1,94.2,6.2,57.0,63.0,58.0,fail
+S00692,male,South,some college,standard,completed,8.3,93.7,6.3,64.0,64.0,61.0,pass
+S00693,male,West,bachelor,standard,none,4.8,100.0,7.9,53.0,51.0,59.0,fail
+S00694,male,West,high school,free/reduced,completed,22.2,82.5,,66.0,66.0,66.0,pass
+S00695,female,West,some college,standard,none,13.5,89.8,5.8,62.0,67.0,66.0,pass
+S00696,female,North,bachelor,standard,none,14.4,77.7,5.1,87.0,90.0,87.0,pass
+S00697,male,North,high school,standard,none,5.3,85.3,7.9,59.0,54.0,53.0,fail
+S00698,male,East,some college,standard,completed,12.0,83.8,6.4,58.0,62.0,56.0,fail
+S00699,female,North,high school,standard,none,14.5,91.7,7.4,50.0,60.0,55.0,fail
+S00700,female,East,bachelor,free/reduced,none,10.7,96.1,8.4,49.0,60.0,59.0,fail
+S00701,male,East,high school,free/reduced,none,17.4,95.9,5.6,61.0,64.0,63.0,pass
+S00702,male,East,master,free/reduced,completed,23.6,81.3,7.0,83.0,75.0,80.0,pass
+S00703,female,West,bachelor,free/reduced,none,7.3,96.0,6.8,50.0,69.0,70.0,pass
+S00704,female,East,high school,standard,completed,6.9,87.6,7.4,67.0,70.0,75.0,pass
+S00705,female,North,high school,free/reduced,completed,7.6,85.4,8.4,69.0,64.0,68.0,pass
+S00706,male,North,some college,standard,completed,20.0,82.3,5.5,75.0,67.0,68.0,pass
+S00707,female,East,bachelor,standard,none,17.2,83.5,7.6,55.0,63.0,59.0,fail
+S00708,male,South,some college,standard,none,11.3,100.0,8.1,74.0,65.0,68.0,pass
+S00709,female,North,,standard,none,12.2,90.5,6.8,53.0,62.0,62.0,fail
+S00710,female,South,high school,standard,none,7.9,,6.8,40.0,35.0,40.0,fail
+S00711,male,East,master,standard,completed,16.5,85.9,7.5,84.0,81.0,83.0,pass
+S00712,male,West,some college,free/reduced,none,10.1,100.0,7.4,60.0,59.0,60.0,fail
+S00713,male,East,bachelor,free/reduced,none,10.7,98.4,7.6,45.0,41.0,45.0,fail
+S00714,male,South,some college,standard,none,15.0,82.2,7.6,58.0,59.0,63.0,pass
+S00715,male,North,master,standard,none,11.1,85.8,5.9,63.0,68.0,68.0,pass
+S00716,male,South,high school,free/reduced,none,10.8,86.3,8.1,64.0,54.0,56.0,fail
+S00717,male,South,high school,standard,completed,12.1,89.2,8.3,65.0,61.0,58.0,pass
+S00718,female,East,master,standard,none,16.0,82.4,7.2,59.0,63.0,59.0,pass
+S00719,female,East,,standard,completed,20.2,91.5,5.4,87.0,84.0,81.0,pass
+S00720,male,North,high school,standard,completed,14.9,99.6,6.9,65.0,63.0,65.0,pass
+S00721,female,North,some college,standard,none,16.0,77.5,7.2,60.0,73.0,72.0,pass
+S00722,male,North,some college,free/reduced,none,11.0,79.0,5.7,32.0,40.0,35.0,fail
+S00723,male,West,some college,free/reduced,none,8.5,84.1,6.6,42.0,49.0,43.0,fail
+S00724,female,East,high school,free/reduced,none,15.3,84.5,5.4,56.0,66.0,65.0,pass
+S00725,male,North,,standard,none,12.9,100.0,7.7,71.0,64.0,62.0,pass
+S00726,female,West,high school,free/reduced,completed,4.9,96.0,7.2,50.0,61.0,62.0,fail
+S00727,male,South,bachelor,free/reduced,completed,10.4,95.6,5.2,56.0,54.0,54.0,fail
+S00728,female,South,high school,standard,none,11.6,85.9,7.4,52.0,58.0,52.0,fail
+S00729,female,West,high school,standard,none,9.4,85.7,6.9,57.0,59.0,60.0,fail
+S00730,male,North,bachelor,standard,none,19.4,76.4,7.6,62.0,53.0,57.0,fail
+S00731,male,North,high school,standard,completed,14.4,94.3,,76.0,74.0,71.0,pass
+S00732,female,East,bachelor,standard,none,18.9,91.9,6.1,78.0,86.0,82.0,pass
+S00733,male,North,high school,standard,completed,13.3,98.3,6.2,76.0,77.0,77.0,pass
+S00734,male,East,master,standard,completed,12.4,86.3,6.4,69.0,69.0,64.0,pass
+S00735,female,North,bachelor,standard,none,7.3,86.9,7.0,48.0,54.0,45.0,fail
+S00736,male,North,bachelor,standard,none,12.1,89.4,7.2,59.0,60.0,54.0,fail
+S00737,male,North,high school,free/reduced,none,12.1,95.1,6.8,47.0,50.0,47.0,fail
+S00738,female,South,high school,standard,completed,5.2,76.2,6.5,44.0,42.0,37.0,fail
+S00739,male,North,some college,standard,none,9.3,93.9,6.6,58.0,53.0,55.0,fail
+S00740,male,North,some college,standard,completed,10.4,87.8,9.8,73.0,73.0,79.0,pass
+S00741,male,West,high school,free/reduced,completed,14.1,79.5,6.2,53.0,48.0,44.0,fail
+S00742,male,South,high school,standard,completed,14.3,71.3,6.4,67.0,65.0,64.0,pass
+S00743,male,South,some college,free/reduced,none,9.1,86.9,10.6,58.0,61.0,69.0,pass
+S00744,female,North,high school,standard,none,14.3,99.6,7.5,66.0,79.0,79.0,pass
+S00745,male,South,some college,standard,completed,11.1,100.0,5.5,72.0,72.0,69.0,pass
+S00746,female,North,high school,standard,none,0.0,90.8,7.9,52.0,57.0,53.0,fail
+S00747,male,East,high school,standard,completed,9.6,100.0,6.0,59.0,65.0,66.0,pass
+S00748,female,North,some college,free/reduced,none,17.4,87.7,8.0,72.0,74.0,80.0,pass
+S00749,female,West,some college,free/reduced,none,3.6,95.6,6.8,40.0,41.0,37.0,fail
+S00750,female,West,high school,standard,completed,12.6,84.4,6.5,63.0,63.0,59.0,pass
+S00751,male,North,some college,free/reduced,none,19.9,83.9,8.8,69.0,67.0,62.0,pass
+S00752,female,North,bachelor,standard,none,8.2,82.6,7.6,49.0,68.0,63.0,pass
+S00753,female,North,some college,standard,none,12.0,71.5,8.1,59.0,64.0,57.0,pass
+S00754,male,East,some college,standard,none,5.5,98.3,7.5,60.0,59.0,57.0,fail
+S00755,male,North,master,standard,completed,20.1,82.9,6.5,83.0,78.0,76.0,pass
+S00756,female,West,some college,free/reduced,none,11.6,81.6,7.7,52.0,62.0,63.0,fail
+S00757,male,East,master,standard,none,12.2,78.6,8.3,55.0,61.0,58.0,fail
+S00758,female,West,bachelor,standard,none,18.8,86.4,7.1,78.0,85.0,84.0,pass
+S00759,female,South,high school,standard,completed,15.3,100.0,9.0,77.0,81.0,73.0,pass
+S00760,male,West,some college,standard,none,7.6,100.0,7.9,53.0,54.0,53.0,fail
+S00761,female,North,bachelor,standard,completed,8.8,74.7,7.2,57.0,67.0,59.0,pass
+S00762,male,South,master,free/reduced,completed,14.5,85.2,,66.0,58.0,56.0,pass
+S00763,male,South,some college,standard,none,8.9,79.7,7.2,52.0,52.0,61.0,fail
+S00764,male,West,high school,standard,completed,1.4,95.9,5.6,54.0,50.0,52.0,fail
+S00765,female,East,some college,standard,completed,11.7,90.3,6.9,57.0,61.0,60.0,fail
+S00766,male,West,high school,standard,none,4.6,82.9,7.2,63.0,54.0,68.0,pass
+S00767,male,North,,standard,none,20.1,88.6,6.5,70.0,63.0,60.0,pass
+S00768,female,West,some college,free/reduced,completed,12.9,84.2,7.4,65.0,65.0,71.0,pass
+S00769,female,South,bachelor,free/reduced,completed,7.5,100.0,7.0,81.0,83.0,74.0,pass
+S00770,female,South,bachelor,standard,completed,8.5,92.4,7.9,73.0,72.0,71.0,pass
+S00771,male,West,some college,free/reduced,completed,2.6,93.4,7.7,49.0,49.0,44.0,fail
+S00772,male,South,some college,standard,none,6.5,66.7,7.2,39.0,37.0,38.0,fail
+S00773,female,South,bachelor,standard,completed,17.1,87.5,5.5,66.0,66.0,65.0,pass
+S00774,male,East,bachelor,free/reduced,completed,23.2,100.0,9.0,88.0,81.0,80.0,pass
+S00775,male,North,bachelor,free/reduced,none,15.6,98.6,6.8,58.0,60.0,65.0,pass
+S00776,male,South,high school,free/reduced,none,11.5,73.2,6.9,46.0,44.0,42.0,fail
+S00777,female,North,some college,standard,none,9.8,85.5,6.6,52.0,54.0,55.0,fail
+S00778,female,North,high school,standard,completed,7.2,78.4,6.5,49.0,53.0,56.0,fail
+S00779,female,West,bachelor,standard,none,22.3,100.0,8.7,93.0,92.0,83.0,pass
+S00780,male,East,some college,standard,completed,11.1,90.0,8.5,61.0,49.0,49.0,fail
+S00781,male,South,some college,free/reduced,none,22.6,81.9,,67.0,64.0,65.0,pass
+S00782,male,South,high school,standard,none,19.0,88.3,6.9,72.0,64.0,67.0,pass
+S00783,female,South,high school,standard,completed,3.3,67.1,7.7,43.0,51.0,54.0,fail
+S00784,female,East,bachelor,standard,none,8.7,79.3,7.1,70.0,65.0,65.0,pass
+S00785,female,West,high school,standard,completed,8.7,88.3,6.8,52.0,62.0,60.0,fail
+S00786,male,West,high school,standard,none,11.6,94.8,7.4,47.0,47.0,44.0,fail
+S00787,female,South,bachelor,standard,completed,11.7,72.5,6.5,68.0,73.0,71.0,pass
+S00788,male,South,bachelor,standard,none,27.0,85.0,7.3,94.0,87.0,85.0,pass
+S00789,male,South,high school,standard,completed,6.6,96.1,7.2,56.0,52.0,53.0,fail
+S00790,female,East,high school,standard,completed,13.1,76.4,7.7,49.0,56.0,55.0,fail
+S00791,female,South,master,standard,none,15.1,89.8,6.3,80.0,86.0,85.0,pass
+S00792,female,East,bachelor,free/reduced,none,12.0,88.5,7.8,48.0,51.0,49.0,fail
+S00793,male,East,some college,standard,none,12.6,100.0,6.0,67.0,65.0,62.0,pass
+S00794,male,South,high school,standard,none,6.8,86.2,6.4,55.0,50.0,52.0,fail
+S00795,female,South,high school,standard,completed,12.5,86.6,6.4,63.0,69.0,56.0,pass
+S00796,female,South,high school,free/reduced,none,14.6,94.8,5.8,60.0,84.0,76.0,pass
+S00797,male,North,bachelor,free/reduced,none,13.6,77.4,8.1,60.0,61.0,57.0,fail
+S00798,female,North,high school,standard,none,14.9,86.2,5.9,54.0,61.0,63.0,fail
+S00799,female,East,high school,standard,none,19.1,84.4,6.2,64.0,73.0,71.0,pass
+S00800,female,South,bachelor,standard,completed,16.7,86.9,8.4,69.0,77.0,72.0,pass
+S00801,female,North,master,free/reduced,none,12.4,,6.4,56.0,70.0,67.0,pass
+S00802,female,East,bachelor,standard,completed,6.1,92.4,6.8,56.0,52.0,49.0,fail
+S00803,male,East,some college,standard,completed,9.0,82.0,5.9,61.0,50.0,48.0,fail
+S00804,male,North,some college,free/reduced,none,10.9,89.1,7.9,54.0,53.0,55.0,fail
+S00805,male,West,some college,free/reduced,none,13.3,99.9,7.9,68.0,60.0,60.0,pass
+S00806,male,West,high school,standard,none,9.6,81.3,7.8,39.0,45.0,42.0,fail
+S00807,male,East,some college,standard,none,7.3,89.2,7.6,58.0,55.0,52.0,fail
+S00808,female,East,some college,standard,none,6.1,86.5,7.1,51.0,39.0,37.0,fail
+S00809,female,North,some college,standard,completed,3.7,87.5,6.4,58.0,72.0,68.0,pass
+S00810,male,West,bachelor,standard,completed,10.8,75.0,6.1,59.0,55.0,57.0,fail
+S00811,female,South,master,free/reduced,none,4.7,99.3,8.4,42.0,50.0,43.0,fail
+S00812,male,West,high school,free/reduced,completed,7.0,81.8,7.8,60.0,60.0,60.0,pass
+S00813,male,East,,standard,none,10.0,,6.2,39.0,50.0,53.0,fail
+S00814,female,North,high school,standard,completed,5.3,83.0,7.0,58.0,64.0,67.0,pass
+S00815,male,North,some college,standard,none,13.9,83.0,6.7,62.0,55.0,58.0,fail
+S00816,male,East,high school,standard,completed,15.7,97.7,5.8,67.0,61.0,66.0,pass
+S00817,female,East,high school,free/reduced,completed,9.3,96.0,7.2,65.0,66.0,73.0,pass
+S00818,female,North,bachelor,standard,completed,9.8,89.7,6.5,60.0,62.0,59.0,pass
+S00819,male,East,some college,standard,completed,14.7,94.1,6.0,56.0,61.0,56.0,fail
+S00820,male,West,master,standard,none,8.4,85.7,5.4,68.0,56.0,51.0,fail
+S00821,female,South,high school,standard,completed,8.1,87.9,,40.0,51.0,56.0,fail
+S00822,male,South,high school,standard,none,18.0,82.7,6.6,63.0,48.0,58.0,fail
+S00823,female,North,some college,free/reduced,completed,16.4,95.2,6.9,75.0,81.0,75.0,pass
+S00824,male,East,high school,free/reduced,none,15.0,,6.0,59.0,59.0,56.0,fail
+S00825,male,South,high school,standard,none,16.6,,7.7,59.0,66.0,62.0,pass
+S00826,female,West,master,free/reduced,none,2.1,85.5,6.9,40.0,45.0,48.0,fail
+S00827,male,South,high school,standard,none,18.8,88.2,7.6,64.0,57.0,53.0,fail
+S00828,male,East,high school,free/reduced,completed,14.0,94.1,6.8,75.0,76.0,68.0,pass
+S00829,male,North,some college,standard,completed,17.1,88.2,6.1,78.0,76.0,85.0,pass
+S00830,female,North,some college,standard,completed,13.9,85.6,7.1,60.0,70.0,69.0,pass
+S00831,female,East,some college,free/reduced,none,12.2,87.8,5.6,52.0,62.0,62.0,fail
+S00832,female,South,some college,standard,completed,10.6,95.2,7.6,52.0,55.0,55.0,fail
+S00833,female,South,bachelor,standard,none,13.8,82.7,6.0,50.0,53.0,56.0,fail
+S00834,female,West,high school,standard,none,10.4,87.0,8.0,54.0,62.0,54.0,fail
+S00835,male,West,some college,standard,completed,16.3,88.1,6.6,77.0,79.0,73.0,pass
+S00836,male,West,bachelor,standard,none,4.1,94.9,8.2,55.0,53.0,53.0,fail
+S00837,male,North,,standard,none,9.3,87.2,5.8,67.0,60.0,50.0,fail
+S00838,female,East,some college,free/reduced,none,22.2,100.0,6.3,63.0,81.0,76.0,pass
+S00839,female,West,some college,standard,none,8.9,86.7,7.4,54.0,59.0,55.0,fail
+S00840,male,South,high school,standard,completed,10.8,86.1,8.3,63.0,57.0,57.0,fail
+S00841,female,North,high school,standard,none,7.6,86.6,8.8,52.0,55.0,51.0,fail
+S00842,male,West,high school,free/reduced,none,13.7,77.5,7.0,60.0,60.0,54.0,fail
+S00843,male,South,bachelor,standard,none,8.3,79.7,9.0,61.0,62.0,54.0,fail
+S00844,female,East,high school,standard,none,11.1,83.8,6.7,55.0,62.0,60.0,fail
+S00845,female,West,bachelor,standard,completed,16.2,97.1,8.2,65.0,71.0,69.0,pass
+S00846,female,East,high school,free/reduced,completed,8.5,87.7,6.0,48.0,50.0,43.0,fail
+S00847,female,South,,free/reduced,completed,15.9,84.1,7.5,63.0,75.0,74.0,pass
+S00848,female,South,bachelor,standard,completed,16.1,97.8,4.4,83.0,85.0,82.0,pass
+S00849,male,South,high school,free/reduced,none,17.3,100.0,5.8,65.0,68.0,64.0,pass
+S00850,male,North,high school,standard,completed,12.7,98.0,7.5,64.0,55.0,50.0,fail
+S00851,male,East,high school,standard,none,28.2,81.2,5.6,78.0,77.0,80.0,pass
+S00852,male,West,bachelor,standard,none,17.3,84.0,7.5,61.0,60.0,55.0,fail
+S00853,male,North,high school,standard,completed,13.6,100.0,8.0,86.0,73.0,76.0,pass
+S00854,female,South,some college,standard,none,7.6,89.9,6.4,65.0,60.0,54.0,fail
+S00855,female,West,some college,standard,completed,11.5,85.9,5.9,61.0,58.0,56.0,fail
+S00856,male,North,bachelor,standard,completed,19.1,93.7,6.5,76.0,75.0,80.0,pass
+S00857,female,South,some college,standard,completed,20.5,96.1,5.9,75.0,85.0,82.0,pass
+S00858,female,South,some college,standard,none,19.4,83.4,6.9,79.0,85.0,86.0,pass
+S00859,male,East,master,free/reduced,none,15.9,89.8,7.1,63.0,67.0,67.0,pass
+S00860,male,North,high school,free/reduced,completed,5.7,95.4,6.7,50.0,55.0,56.0,fail
+S00861,male,East,bachelor,standard,none,14.4,78.7,,70.0,68.0,61.0,pass
+S00862,male,South,high school,standard,none,5.8,88.1,6.2,47.0,50.0,45.0,fail
+S00863,female,East,some college,standard,completed,4.6,79.1,8.5,48.0,63.0,59.0,fail
+S00864,male,North,bachelor,standard,completed,13.2,80.1,,66.0,64.0,70.0,pass
+S00865,male,South,bachelor,standard,completed,14.6,83.5,7.1,63.0,53.0,53.0,fail
+S00866,male,South,,standard,none,16.5,91.8,8.3,74.0,74.0,74.0,pass
+S00867,male,North,high school,free/reduced,none,14.5,85.4,,66.0,58.0,59.0,pass
+S00868,male,North,some college,standard,none,14.7,82.8,6.5,58.0,56.0,63.0,fail
+S00869,female,North,some college,standard,none,7.1,88.4,7.6,62.0,59.0,56.0,fail
+S00870,female,South,some college,standard,none,11.5,78.8,7.5,51.0,61.0,63.0,fail
+S00871,female,North,some college,free/reduced,none,4.5,91.4,6.4,45.0,61.0,52.0,fail
+S00872,female,West,high school,standard,none,2.0,97.1,7.7,37.0,44.0,35.0,fail
+S00873,female,South,high school,free/reduced,none,15.7,87.4,9.0,54.0,61.0,51.0,fail
+S00874,female,West,high school,standard,none,8.2,,7.5,55.0,63.0,64.0,pass
+S00875,male,West,some college,standard,none,16.4,91.0,7.6,72.0,68.0,71.0,pass
+S00876,male,North,high school,standard,none,17.5,71.8,7.7,66.0,63.0,67.0,pass
+S00877,male,East,bachelor,standard,completed,8.9,92.3,5.4,79.0,78.0,76.0,pass
+S00878,male,West,some college,free/reduced,none,15.0,100.0,7.5,72.0,73.0,69.0,pass
+S00879,male,East,high school,standard,completed,8.7,87.0,5.9,65.0,63.0,63.0,pass
+S00880,male,South,bachelor,free/reduced,none,2.8,87.0,6.4,48.0,47.0,51.0,fail
+S00881,female,South,bachelor,standard,none,12.6,93.9,9.4,58.0,71.0,73.0,pass
+S00882,male,North,high school,free/reduced,none,9.6,100.0,6.7,49.0,48.0,52.0,fail
+S00883,female,South,high school,free/reduced,none,9.8,95.8,6.2,49.0,49.0,53.0,fail
+S00884,female,West,high school,standard,none,21.9,70.8,8.3,69.0,79.0,81.0,pass
+S00885,male,West,high school,standard,completed,4.4,,6.0,52.0,53.0,53.0,fail
+S00886,male,North,bachelor,free/reduced,completed,13.9,100.0,6.5,64.0,64.0,64.0,pass
+S00887,female,East,master,standard,none,7.0,93.0,8.4,58.0,58.0,57.0,fail
+S00888,female,South,high school,free/reduced,none,16.5,78.8,7.0,48.0,59.0,54.0,fail
+S00889,female,West,bachelor,standard,completed,13.5,90.3,5.3,77.0,81.0,77.0,pass
+S00890,female,North,,standard,none,13.9,77.8,7.6,63.0,68.0,62.0,pass
+S00891,female,West,some college,standard,none,7.3,97.9,6.6,46.0,56.0,57.0,fail
+S00892,male,West,bachelor,free/reduced,completed,8.2,80.4,8.7,62.0,66.0,68.0,pass
+S00893,male,North,some college,free/reduced,none,16.6,88.6,6.3,62.0,56.0,62.0,pass
+S00894,male,North,high school,standard,completed,20.9,81.1,8.2,81.0,77.0,71.0,pass
+S00895,male,West,some college,free/reduced,none,14.4,83.6,9.0,59.0,62.0,69.0,pass
+S00896,male,North,master,free/reduced,none,7.5,,6.1,69.0,69.0,62.0,pass
+S00897,male,South,high school,standard,none,13.7,88.8,6.8,51.0,60.0,54.0,fail
+S00898,female,West,high school,standard,completed,24.1,83.5,7.4,73.0,83.0,80.0,pass
+S00899,female,East,high school,free/reduced,none,12.5,78.8,6.1,50.0,60.0,63.0,fail
+S00900,male,South,some college,standard,completed,19.3,73.0,7.3,69.0,68.0,68.0,pass
+S00901,female,South,some college,standard,completed,8.3,78.0,6.8,55.0,59.0,57.0,fail
+S00902,female,North,bachelor,free/reduced,completed,11.8,88.9,6.7,65.0,61.0,58.0,pass
+S00903,female,West,bachelor,standard,none,15.1,95.8,7.1,59.0,64.0,58.0,pass
+S00904,male,South,bachelor,free/reduced,none,14.0,83.5,7.1,61.0,56.0,61.0,fail
+S00905,female,North,bachelor,free/reduced,none,8.2,100.0,7.2,62.0,70.0,71.0,pass
+S00906,male,North,high school,free/reduced,none,8.0,82.3,6.3,40.0,47.0,50.0,fail
+S00907,female,West,some college,standard,completed,16.9,86.1,6.4,75.0,73.0,75.0,pass
+S00908,female,North,high school,standard,none,18.0,79.4,6.9,64.0,67.0,56.0,pass
+S00909,female,West,high school,standard,completed,19.6,95.9,7.0,62.0,68.0,62.0,pass
+S00910,female,East,master,standard,none,21.0,100.0,6.5,80.0,88.0,87.0,pass
+S00911,male,West,bachelor,free/reduced,none,12.7,73.9,7.4,47.0,44.0,43.0,fail
+S00912,female,West,master,standard,none,10.4,85.2,5.0,60.0,64.0,61.0,pass
+S00913,female,West,some college,standard,completed,18.8,98.1,6.2,69.0,70.0,66.0,pass
+S00914,male,West,some college,standard,none,15.6,76.4,6.7,57.0,62.0,65.0,pass
+S00915,male,North,some college,standard,none,7.1,92.5,6.1,45.0,42.0,44.0,fail
+S00916,female,East,high school,standard,completed,6.8,97.8,8.8,57.0,63.0,64.0,pass
+S00917,male,South,high school,standard,none,14.5,88.6,7.0,65.0,66.0,64.0,pass
+S00918,male,South,some college,free/reduced,none,11.1,92.4,7.2,51.0,55.0,54.0,fail
+S00919,female,West,high school,standard,none,11.9,100.0,6.5,57.0,55.0,50.0,fail
+S00920,male,West,master,free/reduced,none,17.4,100.0,7.0,76.0,70.0,71.0,pass
+S00921,male,East,high school,free/reduced,none,15.8,87.5,5.7,60.0,65.0,53.0,fail
+S00922,male,South,high school,standard,none,18.6,83.7,6.8,47.0,48.0,42.0,fail
+S00923,female,South,bachelor,free/reduced,completed,2.3,80.6,6.0,63.0,68.0,64.0,pass
+S00924,female,South,high school,standard,none,13.3,95.8,6.7,53.0,69.0,76.0,pass
+S00925,female,South,master,standard,none,15.5,77.0,4.2,68.0,69.0,60.0,pass
+S00926,male,South,bachelor,standard,none,4.4,86.0,5.8,41.0,45.0,41.0,fail
+S00927,male,North,high school,standard,none,8.7,88.8,8.6,38.0,45.0,45.0,fail
+S00928,female,North,bachelor,free/reduced,none,7.8,84.0,7.9,54.0,66.0,69.0,pass
+S00929,female,East,some college,free/reduced,none,12.1,90.2,8.5,62.0,63.0,61.0,pass
+S00930,male,South,bachelor,free/reduced,none,20.1,100.0,8.5,87.0,73.0,78.0,pass
+S00931,male,West,bachelor,standard,none,22.1,87.0,,79.0,79.0,76.0,pass
+S00932,male,East,bachelor,standard,completed,7.9,84.5,6.5,65.0,60.0,58.0,pass
+S00933,female,North,some college,free/reduced,completed,14.6,96.1,5.9,52.0,61.0,61.0,fail
+S00934,male,North,high school,standard,none,14.8,89.9,8.3,72.0,69.0,66.0,pass
+S00935,female,North,bachelor,standard,none,13.9,99.5,,55.0,65.0,65.0,pass
+S00936,male,West,master,standard,none,14.0,89.3,9.7,84.0,88.0,81.0,pass
+S00937,female,North,some college,standard,completed,13.5,86.0,6.6,81.0,84.0,87.0,pass
+S00938,female,South,bachelor,standard,none,20.4,73.7,9.2,81.0,91.0,88.0,pass
+S00939,female,West,some college,standard,none,17.5,75.0,6.8,74.0,76.0,73.0,pass
+S00940,male,West,bachelor,standard,none,6.7,73.3,8.5,46.0,49.0,43.0,fail
+S00941,male,North,master,standard,none,16.0,91.0,8.9,82.0,77.0,74.0,pass
+S00942,female,North,high school,standard,none,16.5,77.1,5.9,54.0,64.0,66.0,pass
+S00943,male,North,high school,standard,completed,13.6,98.0,,56.0,56.0,55.0,fail
+S00944,female,North,some college,standard,completed,17.7,88.2,5.9,82.0,80.0,82.0,pass
+S00945,female,North,some college,free/reduced,none,12.9,86.0,5.6,57.0,70.0,63.0,pass
+S00946,female,East,some college,standard,none,13.0,81.2,7.7,59.0,61.0,60.0,pass
+S00947,male,West,high school,free/reduced,none,12.6,93.0,6.8,48.0,53.0,45.0,fail
+S00948,female,South,some college,free/reduced,none,1.9,81.6,7.1,32.0,34.0,35.0,fail
+S00949,male,East,some college,standard,none,11.6,80.1,7.6,45.0,44.0,46.0,fail
+S00950,female,North,some college,free/reduced,none,8.7,97.5,5.0,56.0,58.0,59.0,fail
+S00951,female,West,bachelor,free/reduced,completed,6.1,90.8,8.4,43.0,47.0,43.0,fail
+S00952,female,East,bachelor,standard,completed,19.2,86.1,6.6,77.0,80.0,78.0,pass
+S00953,male,West,some college,standard,completed,14.5,93.1,7.6,65.0,72.0,71.0,pass
+S00954,female,West,bachelor,standard,completed,11.9,88.1,7.7,54.0,62.0,59.0,fail
+S00955,male,South,some college,free/reduced,none,9.2,91.1,8.5,65.0,53.0,53.0,fail
+S00956,male,North,some college,free/reduced,none,13.5,81.5,6.9,57.0,46.0,57.0,fail
+S00957,female,North,some college,free/reduced,none,17.0,100.0,4.7,66.0,65.0,62.0,pass
+S00958,male,South,high school,free/reduced,none,7.9,83.4,7.1,41.0,36.0,41.0,fail
+S00959,male,West,high school,standard,none,12.0,100.0,7.2,53.0,52.0,49.0,fail
+S00960,female,South,some college,free/reduced,completed,16.3,86.5,5.9,46.0,52.0,53.0,fail
+S00961,female,East,bachelor,standard,none,2.3,94.5,7.2,32.0,29.0,34.0,fail
+S00962,female,South,bachelor,free/reduced,none,11.7,93.9,6.6,65.0,74.0,71.0,pass
+S00963,male,North,high school,standard,none,9.9,97.2,,72.0,73.0,66.0,pass
+S00964,female,South,some college,standard,completed,11.3,81.3,7.7,61.0,74.0,62.0,pass
+S00965,male,East,high school,free/reduced,none,9.5,96.6,6.4,46.0,38.0,39.0,fail
+S00966,male,East,bachelor,free/reduced,none,12.7,100.0,6.6,59.0,56.0,59.0,fail
+S00967,male,South,bachelor,standard,none,21.6,85.9,6.5,93.0,76.0,73.0,pass
+S00968,female,North,some college,standard,completed,10.4,88.3,8.4,57.0,66.0,64.0,pass
+S00969,male,East,some college,standard,completed,13.5,83.8,7.0,61.0,63.0,59.0,pass
+S00970,female,North,high school,free/reduced,none,22.0,85.2,7.1,60.0,78.0,73.0,pass
+S00971,female,West,some college,standard,completed,9.2,100.0,6.5,61.0,63.0,57.0,pass
+S00972,female,North,bachelor,standard,none,21.1,80.0,7.5,73.0,72.0,70.0,pass
+S00973,female,North,bachelor,standard,completed,12.0,80.5,8.5,66.0,80.0,74.0,pass
+S00974,female,South,some college,standard,none,20.9,100.0,7.7,73.0,72.0,66.0,pass
+S00975,female,South,,standard,none,15.8,93.0,,72.0,75.0,70.0,pass
+S00976,female,South,high school,standard,completed,13.5,100.0,7.7,64.0,67.0,63.0,pass
+S00977,female,South,high school,free/reduced,none,11.7,84.4,5.5,49.0,50.0,45.0,fail
+S00978,male,West,high school,free/reduced,none,8.9,89.0,6.0,61.0,55.0,60.0,fail
+S00979,female,South,some college,free/reduced,completed,12.4,82.7,6.8,62.0,72.0,66.0,pass
+S00980,male,South,master,standard,completed,16.5,89.1,6.2,84.0,83.0,73.0,pass
+S00981,male,South,some college,standard,none,11.9,73.8,5.8,40.0,42.0,39.0,fail
+S00982,male,North,high school,free/reduced,completed,10.4,93.5,4.9,54.0,49.0,54.0,fail
+S00983,male,East,high school,free/reduced,completed,10.7,90.6,5.5,66.0,60.0,56.0,pass
+S00984,male,North,high school,standard,none,17.0,87.5,6.7,80.0,71.0,79.0,pass
+S00985,male,East,bachelor,free/reduced,completed,18.1,84.9,6.9,63.0,51.0,50.0,fail
+S00986,male,North,some college,free/reduced,none,8.7,80.8,6.1,52.0,45.0,48.0,fail
+S00987,male,West,bachelor,free/reduced,completed,8.7,93.8,7.1,74.0,79.0,80.0,pass
+S00988,female,South,bachelor,free/reduced,none,13.9,78.6,6.5,51.0,63.0,60.0,fail
+S00989,female,West,high school,standard,none,19.6,92.1,8.2,71.0,71.0,65.0,pass
+S00990,male,South,some college,standard,none,17.7,100.0,6.8,77.0,69.0,66.0,pass
+S00991,female,North,master,standard,none,5.7,99.9,7.8,60.0,57.0,63.0,pass
+S00992,male,West,some college,standard,completed,10.7,76.0,7.2,70.0,72.0,68.0,pass
+S00993,female,East,high school,free/reduced,completed,7.3,83.7,5.5,54.0,58.0,60.0,fail
+S00994,female,East,master,standard,none,10.7,,6.9,70.0,78.0,73.0,pass
+S00995,male,South,bachelor,standard,none,20.0,87.4,5.6,68.0,71.0,70.0,pass
+S00996,male,East,some college,free/reduced,none,4.9,76.8,6.9,50.0,37.0,32.0,fail
+S00997,male,West,some college,free/reduced,none,3.9,91.1,6.2,38.0,45.0,42.0,fail
+S00998,female,East,high school,free/reduced,none,7.9,87.9,7.4,43.0,42.0,38.0,fail
+S00999,male,South,bachelor,standard,completed,13.4,100.0,5.5,71.0,75.0,75.0,pass
+S01000,male,East,some college,free/reduced,completed,15.1,86.0,7.0,65.0,61.0,62.0,pass
+S00522,female,East,high school,free/reduced,none,11.7,89.1,6.5,55.0,59.0,62.0,fail
+S00738,female,South,high school,standard,completed,5.2,76.2,6.5,44.0,42.0,37.0,fail
+S00741,male,West,high school,free/reduced,completed,14.1,79.5,6.2,53.0,48.0,44.0,fail
+S00661,female,North,some college,free/reduced,none,10.6,83.7,9.9,60.0,53.0,53.0,fail
+S00412,female,West,high school,standard,none,9.0,86.8,6.2,52.0,61.0,57.0,fail
+S00679,male,North,high school,standard,completed,18.2,88.6,,88.0,84.0,87.0,pass
+S00627,female,South,high school,standard,none,10.0,86.8,6.3,65.0,62.0,57.0,pass
+S00514,male,West,some college,free/reduced,none,11.5,98.9,9.6,38.0,43.0,35.0,fail

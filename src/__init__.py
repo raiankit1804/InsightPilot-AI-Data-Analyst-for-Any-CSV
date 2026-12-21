@@ -1,0 +1,1 @@
+"""InsightPilot core package."""
